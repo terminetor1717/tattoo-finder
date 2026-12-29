@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axas Tattoo Finder</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">AX</span><div><h1>Tattoo Finder</h1><small>Axas Marketing · studi di tatuaggi in Italia</small></div></div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<nav id="tabs">
+  <button data-tab="ricerca" class="active"><b>1</b> Ricerca su Maps</button>
+  <button data-tab="contatti"><b>2</b> Contatti</button>
+  <button data-tab="messaggi"><b>3</b> Messaggi</button>
+  <button data-tab="risposte"><b>4</b> Risposte</button>
+  <button data-tab="impostazioni" class="right">⚙ Impostazioni</button>
+</nav>
+
+<main>
+  <div id="messaggio" class="banner hidden"></div>
+  <div id="avviso-chiave" class="banner hidden">Per iniziare inserisci la chiave Google in <a href="#" data-goto="impostazioni">Impostazioni</a>.</div>
+
+  <!-- STEP 1 -->
+  <section id="tab-ricerca" class="tab active">
+    <div class="grid2">
+      <div class="card">
+        <h2>Trova gli studi su Google Maps</h2>
+        <p class="muted">Cerca gli studi di tatuaggi e salva il loro link Maps. La ricerca è gratuita: Google non addebita le ricerche che restituiscono solo l'identificativo del luogo.</p>
+        <div class="field">
+          <label><input type="radio" name="modalita" value="piano" checked> Piano Italia <span class="muted">(prosegue da dove era arrivato: Milano, Torino, Roma, poi le grandi città e tutti i comuni sopra 15.000 abitanti)</span></label>
+          <label><input type="radio" name="modalita" value="citta"> Una sola città</label>
+          <input id="citta" list="lista-citta" placeholder="es. Milano" disabled>
+          <datalist id="lista-citta"></datalist>
+        </div>
+        <div class="field inline">
+          <label for="n-ricerche">Ricerche da fare in questo giro <span class="muted small">(non è un limite di Google: puoi metterne anche 3000)</span></label>
+          <input id="n-ricerche" type="number" min="1" max="3000" value="100">
+        </div>
+        <div class="field"><label><input type="checkbox" id="poi-contatti" checked> Poi trova subito Instagram, sito e telefono (step 2) degli studi in attesa</label></div>
+        <div class="actions">
+          <button class="primary" id="avvia-ricerca">Avvia ricerca</button>
+          <button class="ghost stop-btn">Ferma</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Avanzamento</h2>
+        <div id="piano-box"></div>
+        <h3>Città con più studi</h3>
+        <div id="citta-top" class="chips"></div>
+      </div>
+    </div>
+    <div class="card job-card"><div class="job"></div></div>
+  </section>
+
+  <!-- STEP 2 -->
+  <section id="tab-contatti" class="tab">
+    <div class="grid2">
+      <div class="card">
+        <h2>Trova Instagram e sito</h2>
+        <p class="muted">Chiede a Google sito e telefono, fino a 20 studi per volta e senza salvare la scheda. Poi apre il sito di ogni studio, comprese le pagine Contatti e Chi siamo, e ne ricava Instagram e telefono.</p>
+        <div class="field inline">
+          <label for="n-contatti">Studi da completare</label>
+          <input id="n-contatti" type="number" min="1" max="1000" value="100">
+        </div>
+        <div class="actions">
+          <button class="primary" id="avvia-contatti">Trova contatti</button>
+          <button class="ghost stop-btn">Ferma</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Limiti gratuiti di Google</h2>
+        <div id="uso-box"></div>
+        <p class="muted small">Google ne regala 1.000 al mese per tipo. L'app usa prima i gruppi, poi le schede singole per chi resta fuori, e si ferma ai limiti impostati in Impostazioni.</p>
+      </div>
+    </div>
+    <div class="card job-card"><div class="job"></div></div>
+
+    <div class="card">
+      <h2>Cerca su Instagram chi non ha un sito</h2>
+      <p class="muted">Apre la ricerca di Instagram con il nome dello studio già scritto. Tu apri un suo post o il profilo e premi <b>È lui</b> nel riquadro in basso: il profilo viene salvato e si passa allo studio successivo.</p>
+      <div class="actions"><button class="primary" id="cerca-ig" disabled>▶ Cerca i profili mancanti</button><span id="cerca-ig-n" class="chip"></span><span id="cerca-ig-aiuto" class="muted small"></span></div>
+    </div>
+
+    <div class="card">
+      <div class="toolbar">
+        <h2>Studi</h2>
+        <select id="f-stato"><option value="">Tutti gli stati</option></select>
+        <select id="f-citta"><option value="">Tutte le città</option></select>
+        <input id="f-q" placeholder="Cerca nome, Instagram, sito…">
+        <a class="button ghost" href="/api/esporta.csv">Esporta CSV</a>
+      </div>
+      <div class="table-wrap"><table id="tabella"><thead><tr>
+        <th>Città</th><th>Studio</th><th>Instagram</th><th>Telefono</th><th>Sito</th><th>Maps</th><th>Stato</th><th>Note</th>
+      </tr></thead><tbody></tbody></table></div>
+      <div class="pager"><button class="ghost" id="prev">‹</button><span id="pag"></span><button class="ghost" id="next">›</button></div>
+    </div>
+  </section>
+
+  <!-- STEP 3 -->
+  <section id="tab-messaggi" class="tab">
+    <div class="card hidden" id="installa-estensione">
+      <h2>Installa l'estensione (una volta sola)</h2>
+      <p class="muted">Serve a scrivere da sola il messaggio nel box di Instagram. Va installata nel profilo Chrome in cui sei collegato a Instagram, lo stesso in cui è aperta questa pagina.</p>
+      <ol>
+        <li>Apri una scheda nuova e vai su <code>chrome://extensions</code></li>
+        <li>Attiva <b>Modalità sviluppatore</b>, in alto a destra, e lasciala accesa: senza, Chrome blocca gli aggiornamenti automatici</li>
+        <li>Premi <b>Carica estensione non pacchettizzata</b> e scegli la cartella <code id="cartella-estensione"></code></li>
+        <li>Torna qui e ricarica la pagina con <b>F5</b></li>
+      </ol>
+      <div class="actions"><button class="ghost" id="copia-cartella">Copia percorso della cartella</button></div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h2>Giro messaggi</h2>
+        <p class="muted small">Apre la chat del primo studio in lista, con il messaggio già nel box. <span id="giro-spiega"></span></p>
+        <div class="field inline">
+          <label for="m-citta">Dai priorità a</label>
+          <select id="m-citta"><option value="">Nessuna città in particolare</option></select>
+        </div>
+        <div class="actions"><button class="primary" id="giro-btn" disabled>▶ Avvia giro</button><span id="giro-modo" class="chip"></span></div>
+        <p class="muted small">All'inizio e alla fine il giro controlla anche chi ha risposto.</p>
+        <div id="giro-stato" class="small" role="status" style="margin-top:10px"></div>
+      </div>
+      <div class="card">
+        <h2>Oggi</h2>
+        <div id="m-kpi"></div>
+        <div id="m-esiti" class="chips" style="margin-top:10px"></div>
+        <p id="m-da-rispondere" class="small"></p>
+        <div class="actions"><button class="ghost" id="controllo-btn" disabled>Controlla solo le risposte</button></div>
+        <p id="controllo-stato" class="muted small" role="status"></p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="toolbar"><h2>Prossimi studi</h2><span class="spazio"></span><button class="ghost" id="prepara-coda">Aggiungi studi alla lista</button></div>
+      <p class="muted small">Il giro li contatta in quest'ordine e, quando la lista finisce, ne aggiunge altri da solo. Se un profilo non è lo studio giusto premi <b>Scarta</b>: non verrà più proposto.</p>
+      <p id="esito-coda" class="small" role="status"></p>
+      <div id="m-coda"></div>
+    </div>
+    <div class="card hidden" id="m-richiami-box">
+      <h2>Richiami da fare</h2>
+      <p id="m-richiami-fermi" class="small"></p>
+      <p class="muted small">Studi che non hanno risposto. Il giro non li contatta: apri la chat da qui, rileggi il messaggio, premi <b>Invio</b> e poi <b>Inviato ✓</b>.</p>
+      <div id="m-richiami"></div>
+    </div>
+    <div class="card">
+      <h2>In attesa di risposta</h2>
+      <p class="muted small">Quando uno studio risponde, segna qui com'è andata. Chi chiede di non essere ricontattato va su "Non contattare": non comparirà più.</p>
+      <div class="table-wrap"><table><thead><tr><th>Studio</th><th>Città</th><th>Inviato</th><th>Richiamo</th><th>Esito</th></tr></thead><tbody id="m-attesa"></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- STEP 4 -->
+  <section id="tab-risposte" class="tab">
+    <div class="card">
+      <h2>Da rispondere</h2>
+      <p class="muted small">Gli studi che hanno risposto, tranne chi ha detto di no. Il messaggio consigliato si può correggere prima di usarlo: lo invii sempre tu.</p>
+      <p id="m-ai" class="small" role="status"></p>
+      <div id="m-risposte"></div>
+    </div>
+    <div class="card hidden" id="m-archivio-box">
+      <details><summary>Altre risposte (<span id="m-archivio-n">0</span>): negative, automatiche e trattative chiuse</summary><div id="m-archivio"></div></details>
+    </div>
+  </section>
+
+  <!-- IMPOSTAZIONI -->
+  <section id="tab-impostazioni" class="tab">
+    <div class="grid2">
+      <div class="card">
+        <h2>Chiave Google</h2>
+        <p class="muted">Serve una chiave API di Google Cloud con <b>Places API (New)</b> abilitata. Istruzioni passo passo nel file <code>LEGGIMI.md</code>.</p>
+        <div class="field">
+          <label>Chiave attuale: <span id="chiave-attuale" class="mono">—</span></label>
+          <input id="chiave" type="password" placeholder="Incolla qui una nuova chiave (AIza…)" autocomplete="off">
+        </div>
+        <div class="actions">
+          <button class="primary" id="salva-chiave">Salva chiave</button>
+          <button class="ghost" id="test-chiave">Prova chiave</button>
+        </div>
+        <p id="esito-chiave" class="small"></p>
+      </div>
+      <div class="card">
+        <h2>Limiti e ricerca</h2>
+        <div class="field inline"><label for="c-ggiorno">Gruppi da 20 studi al giorno</label><input id="c-ggiorno" type="number" min="0"></div>
+        <div class="field inline"><label for="c-gmese">Gruppi da 20 studi al mese</label><input id="c-gmese" type="number" min="0"></div>
+        <div class="field inline"><label for="c-giorno">Schede singole al giorno</label><input id="c-giorno" type="number" min="0"></div>
+        <div class="field inline"><label for="c-mese">Schede singole al mese</label><input id="c-mese" type="number" min="0"></div>
+        <div class="field inline"><label>Pagine per ricerca (1-3, da 20 risultati)</label><input id="c-pagine" type="number" min="1" max="3"></div>
+        <div class="field"><label><input type="checkbox" id="c-telmaps"> Se il sito non ha il telefono, prendilo dalla scheda Google Maps</label></div>
+        <div class="field"><label>Parole chiave (una per riga)</label><textarea id="c-kw" rows="4"></textarea></div>
+        <div class="actions"><button class="primary" id="salva-config">Salva</button></div>
+        <p id="esito-config" class="small"></p>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Messaggi Instagram</h2>
+      <div class="field auto-box">
+        <label class="switch"><input type="checkbox" role="switch" id="c-auto"><i></i><b>Invio automatico nel giro: <span id="c-auto-stato">spento</span></b></label>
+        <p class="muted small">Spento: il messaggio resta nel box e lo invii tu. Acceso: durante il giro l'estensione invia da sola, aspetta la pausa e passa al prossimo, fino al limite giornaliero. Instagram vieta i messaggi automatici e può limitare o bloccare l'account: se lo accendi, parti con 5 messaggi al giorno.</p>
+        <label class="inline">Pausa massima tra un invio e il successivo, in secondi (ogni volta è a caso tra 30 e questo valore) <input id="c-pausa" type="number" min="30" max="3600"></label>
+      </div>
+      <div class="grid2">
+        <div>
+          <div class="field inline"><label>Messaggi al giorno (massimo)</label><input id="c-dm" type="number" min="1" max="50"></div>
+          <div class="field inline"><label>Richiamo dopo quanti giorni</label><input id="c-richiamo" type="number" min="1" max="30"></div>
+          <div class="field inline"><label for="c-profilo">Profilo Chrome con Instagram</label><select id="c-profilo"></select></div>
+          <div class="field"><label>Firma</label><input id="c-firma"></div>
+          <p class="muted small">Segnaposto utilizzabili: <code>{nome}</code> (nome dello studio, con lo spazio davanti), <code>{citta}</code>, <code>{handle}</code>, <code>{firma}</code>.</p>
+        </div>
+        <div>
+          <div class="field"><label>Primo messaggio: varianti separate da una riga con <code>---</code></label><textarea id="c-msg" rows="10"></textarea></div>
+          <div class="field"><label>Messaggio di richiamo (uno solo)</label><textarea id="c-msg-r" rows="5"></textarea></div>
+        </div>
+      </div>
+      <div class="actions"><button class="primary" id="salva-msg">Salva messaggi</button></div>
+      <p id="esito-msg" class="small"></p>
+    </div>
+    <div class="card">
+      <h2>AI per le risposte</h2>
+      <p class="muted">Divide le risposte in gruppi e, per chi non ha detto di no, consiglia cosa scrivere. Usa il tuo abbonamento su questo PC, senza chiavi. Per il consiglio l'AI riceve nome e città dello studio, i messaggi scambiati e il prompt base qui sotto.</p>
+      <div class="field inline"><label for="c-ai">Quale AI usare</label>
+        <select id="c-ai"><option value="">Nessuna, faccio io</option><option value="claude">Claude</option><option value="chatgpt">ChatGPT</option></select></div>
+      <div id="c-ai-guida" class="small"></div>
+      <div class="actions"><button class="ghost" id="prova-ai">Prova</button></div>
+      <p id="esito-ai" class="small" role="status"></p>
+      <div class="field"><label for="c-contesto">Prompt base: quello che l'AI deve sapere ogni volta che consiglia una risposta</label>
+        <textarea id="c-contesto" rows="12" maxlength="10000" placeholder="Chi siamo: …&#10;Cosa offriamo: …&#10;Prezzi e condizioni: …&#10;Offerta del momento: …&#10;Risultati o esempi da citare: …&#10;Cosa proporre come passo successivo: una chiamata, un preventivo, un link…&#10;Domande frequenti e come rispondere: …&#10;Cosa non dire mai: …&#10;Tono: …"></textarea>
+        <span class="muted small">Se un dato non è scritto qui, per esempio un prezzo, l'AI ha istruzione di non inventarlo.</span></div>
+      <div class="actions"><button class="primary" id="salva-contesto">Salva prompt base</button></div>
+      <p id="esito-contesto" class="small" role="status"></p>
+    </div>
+    <div class="card">
+      <h2>Importa link già raccolti</h2>
+      <p class="muted">CSV con una colonna <code>place_id</code> (ad esempio <code>links/maps_links.csv</code> della raccolta fatta con Claude Code). I doppioni vengono ignorati.</p>
+      <input type="file" id="file-import" accept=".csv">
+      <p id="esito-import" class="small"></p>
+    </div>
+  </section>
+</main>
+<footer><span id="versione"></span> · I dati restano su questo computer, nella cartella <code>dati</code>.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

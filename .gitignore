@@ -1,0 +1,19 @@
+# segreti e dati locali (contengono la chiave Google e i contatti: MAI su GitHub)
+.env
+secrets/
+dati/
+Axas Tattoo Finder/dati/
+
+# stato di esecuzione e binari Windows (non servono alla build Mac)
+Axas Tattoo Finder/aggiornamenti/
+Axas Tattoo Finder/app/programma/
+*.exe
+*.db
+
+# artefatti di pubblicazione (grossi, ricostruibili)
+pubblicazione/
+Axas Tattoo Finder.zip
+
+# Python
+__pycache__/
+*.pyc

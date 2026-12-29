@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- LaunchAgent per l'avvio al login. Va in Contents/Library/LaunchAgents del bundle;
+     l'app lo accende/spegne con SMAppService.agent(plistName:). BundleProgram è il percorso
+     dell'eseguibile dentro il bundle; AXAS_LOGIN=1 dice all'app di partire in silenzio (niente browser). -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.axas.tattoofinder.avvio</string>
+    <key>BundleProgram</key>
+    <string>Contents/MacOS/Tattoo Finder</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>AXAS_LOGIN</key>
+        <string>1</string>
+    </dict>
+</dict>
+</plist>

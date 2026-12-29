@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Axas Tattoo Finder · Messaggi",
+  "version": "2.4.1",
+  "description": "Scrive i messaggi nella chat Instagram degli studi, li invia solo se acceso nell'app, e aiuta a trovare i profili mancanti. Invia all'app la cronologia di navigazione degli ultimi 14 giorni.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "history", "alarms"],
+  "host_permissions": ["http://127.0.0.1:8767/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["http://127.0.0.1:8767/*"], "js": ["app.js"], "run_at": "document_start" },
+    { "matches": ["https://www.instagram.com/*"], "js": ["instagram.js"], "run_at": "document_idle" }
+  ]
+}

@@ -1,0 +1,5073 @@
+{
+"_fonte": "Elenco comuni ISTAT (popolazione censimento 2011) via github.com/matteocontrini/comuni-json; comuni con almeno 15.000 abitanti, ordinati per popolazione",
+"comuni": [
+{
+"nome": "Roma",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 2617175
+},
+{
+"nome": "Milano",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 1242123
+},
+{
+"nome": "Napoli",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 962003
+},
+{
+"nome": "Torino",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 872367
+},
+{
+"nome": "Palermo",
+"provincia": "Palermo",
+"sigla": "PA",
+"regione": "Sicilia",
+"popolazione": 657561
+},
+{
+"nome": "Genova",
+"provincia": "Genova",
+"sigla": "GE",
+"regione": "Liguria",
+"popolazione": 586180
+},
+{
+"nome": "Bologna",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 371337
+},
+{
+"nome": "Firenze",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 358079
+},
+{
+"nome": "Bari",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 315933
+},
+{
+"nome": "Catania",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 293902
+},
+{
+"nome": "Venezia",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 261362
+},
+{
+"nome": "Verona",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 252520
+},
+{
+"nome": "Messina",
+"provincia": "Messina",
+"sigla": "ME",
+"regione": "Sicilia",
+"popolazione": 243262
+},
+{
+"nome": "Padova",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 206192
+},
+{
+"nome": "Trieste",
+"provincia": "Trieste",
+"sigla": "TS",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 202123
+},
+{
+"nome": "Taranto",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 200154
+},
+{
+"nome": "Brescia",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 189902
+},
+{
+"nome": "Prato",
+"provincia": "Prato",
+"sigla": "PO",
+"regione": "Toscana",
+"popolazione": 185456
+},
+{
+"nome": "Reggio di Calabria",
+"provincia": "Reggio Calabria",
+"sigla": "RC",
+"regione": "Calabria",
+"popolazione": 180817
+},
+{
+"nome": "Modena",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 179149
+},
+{
+"nome": "Parma",
+"provincia": "Parma",
+"sigla": "PR",
+"regione": "Emilia-Romagna",
+"popolazione": 175895
+},
+{
+"nome": "Perugia",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 162449
+},
+{
+"nome": "Reggio nell'Emilia",
+"provincia": "Reggio nell'Emilia",
+"sigla": "RE",
+"regione": "Emilia-Romagna",
+"popolazione": 162082
+},
+{
+"nome": "Livorno",
+"provincia": "Livorno",
+"sigla": "LI",
+"regione": "Toscana",
+"popolazione": 157052
+},
+{
+"nome": "Ravenna",
+"provincia": "Ravenna",
+"sigla": "RA",
+"regione": "Emilia-Romagna",
+"popolazione": 153740
+},
+{
+"nome": "Cagliari",
+"provincia": "Cagliari",
+"sigla": "CA",
+"regione": "Sardegna",
+"popolazione": 149883
+},
+{
+"nome": "Foggia",
+"provincia": "Foggia",
+"sigla": "FG",
+"regione": "Puglia",
+"popolazione": 147036
+},
+{
+"nome": "Rimini",
+"provincia": "Rimini",
+"sigla": "RN",
+"regione": "Emilia-Romagna",
+"popolazione": 139601
+},
+{
+"nome": "Salerno",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 132608
+},
+{
+"nome": "Ferrara",
+"provincia": "Ferrara",
+"sigla": "FE",
+"regione": "Emilia-Romagna",
+"popolazione": 132545
+},
+{
+"nome": "Sassari",
+"provincia": "Sassari",
+"sigla": "SS",
+"regione": "Sardegna",
+"popolazione": 123782
+},
+{
+"nome": "Monza",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 119856
+},
+{
+"nome": "Siracusa",
+"provincia": "Siracusa",
+"sigla": "SR",
+"regione": "Sicilia",
+"popolazione": 118385
+},
+{
+"nome": "Latina",
+"provincia": "Latina",
+"sigla": "LT",
+"regione": "Lazio",
+"popolazione": 117892
+},
+{
+"nome": "Pescara",
+"provincia": "Pescara",
+"sigla": "PE",
+"regione": "Abruzzo",
+"popolazione": 117166
+},
+{
+"nome": "Forlì",
+"provincia": "Forlì-Cesena",
+"sigla": "FC",
+"regione": "Emilia-Romagna",
+"popolazione": 116434
+},
+{
+"nome": "Bergamo",
+"provincia": "Bergamo",
+"sigla": "BG",
+"regione": "Lombardia",
+"popolazione": 115349
+},
+{
+"nome": "Trento",
+"provincia": "Trento",
+"sigla": "TN",
+"regione": "Trentino-Alto Adige/Südtirol",
+"popolazione": 114198
+},
+{
+"nome": "Vicenza",
+"provincia": "Vicenza",
+"sigla": "VI",
+"regione": "Veneto",
+"popolazione": 111500
+},
+{
+"nome": "Terni",
+"provincia": "Terni",
+"sigla": "TR",
+"regione": "Umbria",
+"popolazione": 109193
+},
+{
+"nome": "Giugliano in Campania",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 108793
+},
+{
+"nome": "Bolzano",
+"provincia": "Bolzano/Bozen",
+"sigla": "BZ",
+"regione": "Trentino-Alto Adige/Südtirol",
+"popolazione": 102575
+},
+{
+"nome": "Novara",
+"provincia": "Novara",
+"sigla": "NO",
+"regione": "Piemonte",
+"popolazione": 101952
+},
+{
+"nome": "Ancona",
+"provincia": "Ancona",
+"sigla": "AN",
+"regione": "Marche",
+"popolazione": 100497
+},
+{
+"nome": "Piacenza",
+"provincia": "Piacenza",
+"sigla": "PC",
+"regione": "Emilia-Romagna",
+"popolazione": 100311
+},
+{
+"nome": "Andria",
+"provincia": "Barletta-Andria-Trani",
+"sigla": "BT",
+"regione": "Puglia",
+"popolazione": 100052
+},
+{
+"nome": "Udine",
+"provincia": "Udine",
+"sigla": "UD",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 98287
+},
+{
+"nome": "Arezzo",
+"provincia": "Arezzo",
+"sigla": "AR",
+"regione": "Toscana",
+"popolazione": 98144
+},
+{
+"nome": "Cesena",
+"provincia": "Forlì-Cesena",
+"sigla": "FC",
+"regione": "Emilia-Romagna",
+"popolazione": 95990
+},
+{
+"nome": "Barletta",
+"provincia": "Barletta-Andria-Trani",
+"sigla": "BT",
+"regione": "Puglia",
+"popolazione": 94239
+},
+{
+"nome": "Pesaro",
+"provincia": "Pesaro e Urbino",
+"sigla": "PU",
+"regione": "Marche",
+"popolazione": 94237
+},
+{
+"nome": "La Spezia",
+"provincia": "La Spezia",
+"sigla": "SP",
+"regione": "Liguria",
+"popolazione": 92659
+},
+{
+"nome": "Lecce",
+"provincia": "Lecce",
+"sigla": "LE",
+"regione": "Puglia",
+"popolazione": 89916
+},
+{
+"nome": "Alessandria",
+"provincia": "Alessandria",
+"sigla": "AL",
+"regione": "Piemonte",
+"popolazione": 89411
+},
+{
+"nome": "Catanzaro",
+"provincia": "Catanzaro",
+"sigla": "CZ",
+"regione": "Calabria",
+"popolazione": 89364
+},
+{
+"nome": "Pistoia",
+"provincia": "Pistoia",
+"sigla": "PT",
+"regione": "Toscana",
+"popolazione": 89101
+},
+{
+"nome": "Brindisi",
+"provincia": "Brindisi",
+"sigla": "BR",
+"regione": "Puglia",
+"popolazione": 88812
+},
+{
+"nome": "Lucca",
+"provincia": "Lucca",
+"sigla": "LU",
+"regione": "Toscana",
+"popolazione": 87200
+},
+{
+"nome": "Torre del Greco",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 85922
+},
+{
+"nome": "Pisa",
+"provincia": "Pisa",
+"sigla": "PI",
+"regione": "Toscana",
+"popolazione": 85858
+},
+{
+"nome": "Como",
+"provincia": "Como",
+"sigla": "CO",
+"regione": "Lombardia",
+"popolazione": 82045
+},
+{
+"nome": "Guidonia Montecelio",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 81447
+},
+{
+"nome": "Treviso",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 81014
+},
+{
+"nome": "Pozzuoli",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 80357
+},
+{
+"nome": "Marsala",
+"provincia": "Trapani",
+"sigla": "TP",
+"regione": "Sicilia",
+"popolazione": 80218
+},
+{
+"nome": "Varese",
+"provincia": "Varese",
+"sigla": "VA",
+"regione": "Lombardia",
+"popolazione": 79793
+},
+{
+"nome": "Busto Arsizio",
+"provincia": "Varese",
+"sigla": "VA",
+"regione": "Lombardia",
+"popolazione": 79692
+},
+{
+"nome": "Casoria",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 78647
+},
+{
+"nome": "Grosseto",
+"provincia": "Grosseto",
+"sigla": "GR",
+"regione": "Toscana",
+"popolazione": 78630
+},
+{
+"nome": "Sesto San Giovanni",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 76514
+},
+{
+"nome": "Gela",
+"provincia": "Caltanissetta",
+"sigla": "CL",
+"regione": "Sicilia",
+"popolazione": 75668
+},
+{
+"nome": "Caserta",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 75640
+},
+{
+"nome": "Corigliano-Rossano",
+"provincia": "Cosenza",
+"sigla": "CS",
+"regione": "Calabria",
+"popolazione": 74848
+},
+{
+"nome": "Asti",
+"provincia": "Asti",
+"sigla": "AT",
+"regione": "Piemonte",
+"popolazione": 73899
+},
+{
+"nome": "Cinisello Balsamo",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 71128
+},
+{
+"nome": "Lamezia Terme",
+"provincia": "Catanzaro",
+"sigla": "CZ",
+"regione": "Calabria",
+"popolazione": 70336
+},
+{
+"nome": "Ragusa",
+"provincia": "Ragusa",
+"sigla": "RG",
+"regione": "Sicilia",
+"popolazione": 69794
+},
+{
+"nome": "Cremona",
+"provincia": "Cremona",
+"sigla": "CR",
+"regione": "Lombardia",
+"popolazione": 69589
+},
+{
+"nome": "Altamura",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 69529
+},
+{
+"nome": "Cosenza",
+"provincia": "Cosenza",
+"sigla": "CS",
+"regione": "Calabria",
+"popolazione": 69484
+},
+{
+"nome": "Quartu Sant'Elena",
+"provincia": "Cagliari",
+"sigla": "CA",
+"regione": "Sardegna",
+"popolazione": 69296
+},
+{
+"nome": "Trapani",
+"provincia": "Trapani",
+"sigla": "TP",
+"regione": "Sicilia",
+"popolazione": 69241
+},
+{
+"nome": "Massa",
+"provincia": "Massa-Carrara",
+"sigla": "MS",
+"regione": "Toscana",
+"popolazione": 68856
+},
+{
+"nome": "Pavia",
+"provincia": "Pavia",
+"sigla": "PV",
+"regione": "Lombardia",
+"popolazione": 68280
+},
+{
+"nome": "Imola",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 67892
+},
+{
+"nome": "Fiumicino",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 67626
+},
+{
+"nome": "Carpi",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 67268
+},
+{
+"nome": "Aprilia",
+"provincia": "Latina",
+"sigla": "LT",
+"regione": "Lazio",
+"popolazione": 66979
+},
+{
+"nome": "L'Aquila",
+"provincia": "L'Aquila",
+"sigla": "AQ",
+"regione": "Abruzzo",
+"popolazione": 66964
+},
+{
+"nome": "Potenza",
+"provincia": "Potenza",
+"sigla": "PZ",
+"regione": "Basilicata",
+"popolazione": 66777
+},
+{
+"nome": "Castellammare di Stabia",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 65944
+},
+{
+"nome": "Carrara",
+"provincia": "Massa-Carrara",
+"sigla": "MS",
+"regione": "Toscana",
+"popolazione": 64689
+},
+{
+"nome": "Afragola",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 63820
+},
+{
+"nome": "Viterbo",
+"provincia": "Viterbo",
+"sigla": "VT",
+"regione": "Lazio",
+"popolazione": 63209
+},
+{
+"nome": "Fano",
+"provincia": "Pesaro e Urbino",
+"sigla": "PU",
+"regione": "Marche",
+"popolazione": 62901
+},
+{
+"nome": "Viareggio",
+"provincia": "Lucca",
+"sigla": "LU",
+"regione": "Toscana",
+"popolazione": 61857
+},
+{
+"nome": "Caltanissetta",
+"provincia": "Caltanissetta",
+"sigla": "CL",
+"regione": "Sicilia",
+"popolazione": 61711
+},
+{
+"nome": "Benevento",
+"provincia": "Benevento",
+"sigla": "BN",
+"regione": "Campania",
+"popolazione": 61489
+},
+{
+"nome": "Vittoria",
+"provincia": "Ragusa",
+"sigla": "RG",
+"regione": "Sicilia",
+"popolazione": 61006
+},
+{
+"nome": "Savona",
+"provincia": "Savona",
+"sigla": "SV",
+"regione": "Liguria",
+"popolazione": 60661
+},
+{
+"nome": "Molfetta",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 60433
+},
+{
+"nome": "Vigevano",
+"provincia": "Pavia",
+"sigla": "PV",
+"regione": "Lombardia",
+"popolazione": 60109
+},
+{
+"nome": "Matera",
+"provincia": "Matera",
+"sigla": "MT",
+"regione": "Basilicata",
+"popolazione": 59796
+},
+{
+"nome": "Crotone",
+"provincia": "Crotone",
+"sigla": "KR",
+"regione": "Calabria",
+"popolazione": 58881
+},
+{
+"nome": "Agrigento",
+"provincia": "Agrigento",
+"sigla": "AG",
+"regione": "Sicilia",
+"popolazione": 58323
+},
+{
+"nome": "Faenza",
+"provincia": "Ravenna",
+"sigla": "RA",
+"regione": "Emilia-Romagna",
+"popolazione": 57748
+},
+{
+"nome": "Legnano",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 57647
+},
+{
+"nome": "Marano di Napoli",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 57204
+},
+{
+"nome": "Cerignola",
+"provincia": "Foggia",
+"sigla": "FG",
+"regione": "Puglia",
+"popolazione": 56653
+},
+{
+"nome": "Acerra",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 56465
+},
+{
+"nome": "Pomezia",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 56372
+},
+{
+"nome": "Bitonto",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 56258
+},
+{
+"nome": "Manfredonia",
+"provincia": "Foggia",
+"sigla": "FG",
+"regione": "Puglia",
+"popolazione": 56257
+},
+{
+"nome": "Foligno",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 56045
+},
+{
+"nome": "Moncalieri",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 55875
+},
+{
+"nome": "Trani",
+"provincia": "Barletta-Andria-Trani",
+"sigla": "BT",
+"regione": "Puglia",
+"popolazione": 55842
+},
+{
+"nome": "Portici",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 55765
+},
+{
+"nome": "Cuneo",
+"provincia": "Cuneo",
+"sigla": "CN",
+"regione": "Piemonte",
+"popolazione": 55013
+},
+{
+"nome": "San Severo",
+"provincia": "Foggia",
+"sigla": "FG",
+"regione": "Puglia",
+"popolazione": 54906
+},
+{
+"nome": "Bisceglie",
+"provincia": "Barletta-Andria-Trani",
+"sigla": "BT",
+"regione": "Puglia",
+"popolazione": 54678
+},
+{
+"nome": "Teramo",
+"provincia": "Teramo",
+"sigla": "TE",
+"regione": "Abruzzo",
+"popolazione": 54294
+},
+{
+"nome": "Bagheria",
+"provincia": "Palermo",
+"sigla": "PA",
+"regione": "Sicilia",
+"popolazione": 54257
+},
+{
+"nome": "Avellino",
+"provincia": "Avellino",
+"sigla": "AV",
+"regione": "Campania",
+"popolazione": 54222
+},
+{
+"nome": "Sanremo",
+"provincia": "Imperia",
+"sigla": "IM",
+"regione": "Liguria",
+"popolazione": 54137
+},
+{
+"nome": "Modica",
+"provincia": "Ragusa",
+"sigla": "RG",
+"regione": "Sicilia",
+"popolazione": 53959
+},
+{
+"nome": "Cava de' Tirreni",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 53885
+},
+{
+"nome": "Ercolano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 53677
+},
+{
+"nome": "Olbia",
+"provincia": "Sassari",
+"sigla": "SS",
+"regione": "Sardegna",
+"popolazione": 53307
+},
+{
+"nome": "Tivoli",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 52910
+},
+{
+"nome": "Siena",
+"provincia": "Siena",
+"sigla": "SI",
+"regione": "Toscana",
+"popolazione": 52839
+},
+{
+"nome": "Aversa",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 52830
+},
+{
+"nome": "Velletri",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 52295
+},
+{
+"nome": "Chieti",
+"provincia": "Chieti",
+"sigla": "CH",
+"regione": "Abruzzo",
+"popolazione": 51484
+},
+{
+"nome": "Acireale",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 51456
+},
+{
+"nome": "Civitavecchia",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 51229
+},
+{
+"nome": "Pordenone",
+"provincia": "Pordenone",
+"sigla": "PN",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 50583
+},
+{
+"nome": "Battipaglia",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 50464
+},
+{
+"nome": "Gallarate",
+"provincia": "Varese",
+"sigla": "VA",
+"regione": "Lombardia",
+"popolazione": 50456
+},
+{
+"nome": "Montesilvano",
+"provincia": "Pescara",
+"sigla": "PE",
+"regione": "Abruzzo",
+"popolazione": 50413
+},
+{
+"nome": "Rovigo",
+"provincia": "Rovigo",
+"sigla": "RO",
+"regione": "Veneto",
+"popolazione": 50164
+},
+{
+"nome": "Rho",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 50052
+},
+{
+"nome": "Scafati",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 50013
+},
+{
+"nome": "Mazara del Vallo",
+"provincia": "Trapani",
+"sigla": "TP",
+"regione": "Sicilia",
+"popolazione": 49995
+},
+{
+"nome": "Ascoli Piceno",
+"provincia": "Ascoli Piceno",
+"sigla": "AP",
+"regione": "Marche",
+"popolazione": 49958
+},
+{
+"nome": "Scandicci",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 49765
+},
+{
+"nome": "Chioggia",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 49735
+},
+{
+"nome": "Anzio",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 49731
+},
+{
+"nome": "Collegno",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 49083
+},
+{
+"nome": "Martina Franca",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 49009
+},
+{
+"nome": "Campobasso",
+"provincia": "Campobasso",
+"sigla": "CB",
+"regione": "Molise",
+"popolazione": 48747
+},
+{
+"nome": "Rivoli",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 48632
+},
+{
+"nome": "Casalnuovo di Napoli",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 48621
+},
+{
+"nome": "Monopoli",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 48529
+},
+{
+"nome": "Corato",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 48072
+},
+{
+"nome": "Paternò",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 47870
+},
+{
+"nome": "Nichelino",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 47851
+},
+{
+"nome": "Sesto Fiorentino",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 47742
+},
+{
+"nome": "Misterbianco",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 47356
+},
+{
+"nome": "San Benedetto del Tronto",
+"provincia": "Ascoli Piceno",
+"sigla": "AP",
+"regione": "Marche",
+"popolazione": 46963
+},
+{
+"nome": "Settimo Torinese",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 46873
+},
+{
+"nome": "Lecco",
+"provincia": "Lecco",
+"sigla": "LC",
+"regione": "Lombardia",
+"popolazione": 46705
+},
+{
+"nome": "Frosinone",
+"provincia": "Frosinone",
+"sigla": "FR",
+"regione": "Lazio",
+"popolazione": 46649
+},
+{
+"nome": "Mantova",
+"provincia": "Mantova",
+"sigla": "MN",
+"regione": "Lombardia",
+"popolazione": 46649
+},
+{
+"nome": "Nocera Inferiore",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 46563
+},
+{
+"nome": "Paderno Dugnano",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 46562
+},
+{
+"nome": "Empoli",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 46541
+},
+{
+"nome": "Vercelli",
+"provincia": "Vercelli",
+"sigla": "VC",
+"regione": "Piemonte",
+"popolazione": 46308
+},
+{
+"nome": "Rieti",
+"provincia": "Rieti",
+"sigla": "RI",
+"regione": "Lazio",
+"popolazione": 46187
+},
+{
+"nome": "Cologno Monzese",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 45786
+},
+{
+"nome": "San Giorgio a Cremano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 45523
+},
+{
+"nome": "Nettuno",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 45460
+},
+{
+"nome": "Alcamo",
+"provincia": "Trapani",
+"sigla": "TP",
+"regione": "Sicilia",
+"popolazione": 45314
+},
+{
+"nome": "Capannori",
+"provincia": "Lucca",
+"sigla": "LU",
+"regione": "Toscana",
+"popolazione": 44898
+},
+{
+"nome": "Senigallia",
+"provincia": "Ancona",
+"sigla": "AN",
+"regione": "Marche",
+"popolazione": 44361
+},
+{
+"nome": "Terracina",
+"provincia": "Latina",
+"sigla": "LT",
+"regione": "Lazio",
+"popolazione": 44233
+},
+{
+"nome": "Ardea",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 44202
+},
+{
+"nome": "Cascina",
+"provincia": "Pisa",
+"sigla": "PI",
+"regione": "Toscana",
+"popolazione": 43833
+},
+{
+"nome": "Biella",
+"provincia": "Biella",
+"sigla": "BI",
+"regione": "Piemonte",
+"popolazione": 43818
+},
+{
+"nome": "Gravina in Puglia",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 43614
+},
+{
+"nome": "Torre Annunziata",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 43521
+},
+{
+"nome": "Lodi",
+"provincia": "Lodi",
+"sigla": "LO",
+"regione": "Lombardia",
+"popolazione": 43332
+},
+{
+"nome": "Seregno",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 43001
+},
+{
+"nome": "Bassano del Grappa",
+"provincia": "Vicenza",
+"sigla": "VI",
+"regione": "Veneto",
+"popolazione": 42984
+},
+{
+"nome": "Campi Bisenzio",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 42929
+},
+{
+"nome": "Imperia",
+"provincia": "Imperia",
+"sigla": "IM",
+"regione": "Liguria",
+"popolazione": 42322
+},
+{
+"nome": "Lissone",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 42220
+},
+{
+"nome": "Macerata",
+"provincia": "Macerata",
+"sigla": "MC",
+"regione": "Marche",
+"popolazione": 42019
+},
+{
+"nome": "Barcellona Pozzo di Gotto",
+"provincia": "Messina",
+"sigla": "ME",
+"regione": "Sicilia",
+"popolazione": 41632
+},
+{
+"nome": "Sciacca",
+"provincia": "Agrigento",
+"sigla": "AG",
+"regione": "Sicilia",
+"popolazione": 40899
+},
+{
+"nome": "Avezzano",
+"provincia": "L'Aquila",
+"sigla": "AQ",
+"regione": "Abruzzo",
+"popolazione": 40744
+},
+{
+"nome": "San Donà di Piave",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 40646
+},
+{
+"nome": "Alghero",
+"provincia": "Sassari",
+"sigla": "SS",
+"regione": "Sardegna",
+"popolazione": 40641
+},
+{
+"nome": "Desio",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 40397
+},
+{
+"nome": "Jesi",
+"provincia": "Ancona",
+"sigla": "AN",
+"regione": "Marche",
+"popolazione": 40303
+},
+{
+"nome": "Marcianise",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 40297
+},
+{
+"nome": "Civitanova Marche",
+"provincia": "Macerata",
+"sigla": "MC",
+"regione": "Marche",
+"popolazione": 40217
+},
+{
+"nome": "Pomigliano d'Arco",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 40083
+},
+{
+"nome": "Città di Castello",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 40064
+},
+{
+"nome": "Rozzano",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 39983
+},
+{
+"nome": "Sassuolo",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 39885
+},
+{
+"nome": "Monterotondo",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 39502
+},
+{
+"nome": "Fasano",
+"provincia": "Brindisi",
+"sigla": "BR",
+"regione": "Puglia",
+"popolazione": 39482
+},
+{
+"nome": "Maddaloni",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 39409
+},
+{
+"nome": "Quarto",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 39221
+},
+{
+"nome": "Schio",
+"provincia": "Vicenza",
+"sigla": "VI",
+"regione": "Veneto",
+"popolazione": 39131
+},
+{
+"nome": "Vasto",
+"provincia": "Chieti",
+"sigla": "CH",
+"regione": "Abruzzo",
+"popolazione": 38747
+},
+{
+"nome": "Cantù",
+"provincia": "Como",
+"sigla": "CO",
+"regione": "Lombardia",
+"popolazione": 38717
+},
+{
+"nome": "Saronno",
+"provincia": "Varese",
+"sigla": "VA",
+"regione": "Lombardia",
+"popolazione": 38598
+},
+{
+"nome": "Mira",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 38552
+},
+{
+"nome": "Albano Laziale",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 38433
+},
+{
+"nome": "Spoleto",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 38429
+},
+{
+"nome": "Marino",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 38245
+},
+{
+"nome": "Eboli",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 38219
+},
+{
+"nome": "Voghera",
+"provincia": "Pavia",
+"sigla": "PV",
+"regione": "Lombardia",
+"popolazione": 38174
+},
+{
+"nome": "Licata",
+"provincia": "Agrigento",
+"sigla": "AG",
+"regione": "Sicilia",
+"popolazione": 38125
+},
+{
+"nome": "Caltagirone",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 38123
+},
+{
+"nome": "Monreale",
+"provincia": "Palermo",
+"sigla": "PA",
+"regione": "Sicilia",
+"popolazione": 38018
+},
+{
+"nome": "Rovereto",
+"provincia": "Trento",
+"sigla": "TN",
+"regione": "Trentino-Alto Adige/Südtirol",
+"popolazione": 37754
+},
+{
+"nome": "Caivano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 37654
+},
+{
+"nome": "Modugno",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 37532
+},
+{
+"nome": "Merano",
+"provincia": "Bolzano/Bozen",
+"sigla": "BZ",
+"regione": "Trentino-Alto Adige/Südtirol",
+"popolazione": 37368
+},
+{
+"nome": "Ladispoli",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 37293
+},
+{
+"nome": "Ciampino",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 37235
+},
+{
+"nome": "Grugliasco",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 37194
+},
+{
+"nome": "Fondi",
+"provincia": "Latina",
+"sigla": "LT",
+"regione": "Lazio",
+"popolazione": 37180
+},
+{
+"nome": "Fermo",
+"provincia": "Fermo",
+"sigla": "FM",
+"regione": "Marche",
+"popolazione": 37016
+},
+{
+"nome": "Cesano Maderno",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 37010
+},
+{
+"nome": "Francavilla Fontana",
+"provincia": "Brindisi",
+"sigla": "BR",
+"regione": "Puglia",
+"popolazione": 36955
+},
+{
+"nome": "Melito di Napoli",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 36933
+},
+{
+"nome": "Nuoro",
+"provincia": "Nuoro",
+"sigla": "NU",
+"regione": "Sardegna",
+"popolazione": 36674
+},
+{
+"nome": "Formia",
+"provincia": "Latina",
+"sigla": "LT",
+"regione": "Lazio",
+"popolazione": 36331
+},
+{
+"nome": "Augusta",
+"provincia": "Siracusa",
+"sigla": "SR",
+"regione": "Sicilia",
+"popolazione": 36169
+},
+{
+"nome": "San Giuliano Milanese",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 35971
+},
+{
+"nome": "Chieri",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 35962
+},
+{
+"nome": "Lanciano",
+"provincia": "Chieti",
+"sigla": "CH",
+"regione": "Abruzzo",
+"popolazione": 35921
+},
+{
+"nome": "Carini",
+"provincia": "Palermo",
+"sigla": "PA",
+"regione": "Sicilia",
+"popolazione": 35681
+},
+{
+"nome": "Belluno",
+"provincia": "Belluno",
+"sigla": "BL",
+"regione": "Veneto",
+"popolazione": 35591
+},
+{
+"nome": "Bollate",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 35557
+},
+{
+"nome": "Cisterna di Latina",
+"provincia": "Latina",
+"sigla": "LT",
+"regione": "Lazio",
+"popolazione": 35551
+},
+{
+"nome": "Adrano",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 35549
+},
+{
+"nome": "Gorizia",
+"provincia": "Gorizia",
+"sigla": "GO",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 35212
+},
+{
+"nome": "Cerveteri",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 35207
+},
+{
+"nome": "Casalecchio di Reno",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 35173
+},
+{
+"nome": "Pioltello",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 35066
+},
+{
+"nome": "Arzano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 34933
+},
+{
+"nome": "Canicattì",
+"provincia": "Agrigento",
+"sigla": "AG",
+"regione": "Sicilia",
+"popolazione": 34863
+},
+{
+"nome": "Pinerolo",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 34854
+},
+{
+"nome": "Casale Monferrato",
+"provincia": "Alessandria",
+"sigla": "AL",
+"regione": "Piemonte",
+"popolazione": 34812
+},
+{
+"nome": "Cento",
+"provincia": "Ferrara",
+"sigla": "FE",
+"regione": "Emilia-Romagna",
+"popolazione": 34723
+},
+{
+"nome": "Pagani",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 34671
+},
+{
+"nome": "Somma Vesuviana",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 34592
+},
+{
+"nome": "Riccione",
+"provincia": "Rimini",
+"sigla": "RN",
+"regione": "Emilia-Romagna",
+"popolazione": 34536
+},
+{
+"nome": "Mugnano di Napoli",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 34504
+},
+{
+"nome": "Conegliano",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 34428
+},
+{
+"nome": "Piombino",
+"provincia": "Livorno",
+"sigla": "LI",
+"regione": "Toscana",
+"popolazione": 34419
+},
+{
+"nome": "Lucera",
+"provincia": "Foggia",
+"sigla": "FG",
+"regione": "Puglia",
+"popolazione": 34333
+},
+{
+"nome": "Sant'Antimo",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 34107
+},
+{
+"nome": "Aosta",
+"provincia": "Valle d'Aosta/Vallée d'Aoste",
+"sigla": "AO",
+"regione": "Valle d'Aosta/Vallée d'Aoste",
+"popolazione": 34102
+},
+{
+"nome": "Osimo",
+"provincia": "Ancona",
+"sigla": "AN",
+"regione": "Marche",
+"popolazione": 33991
+},
+{
+"nome": "Nola",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 33979
+},
+{
+"nome": "Limbiate",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 33903
+},
+{
+"nome": "Venaria Reale",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 33741
+},
+{
+"nome": "Corsico",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 33669
+},
+{
+"nome": "Formigine",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 33667
+},
+{
+"nome": "Cassino",
+"provincia": "Frosinone",
+"sigla": "FR",
+"regione": "Lazio",
+"popolazione": 33658
+},
+{
+"nome": "Rende",
+"provincia": "Cosenza",
+"sigla": "CS",
+"regione": "Calabria",
+"popolazione": 33555
+},
+{
+"nome": "Segrate",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 33519
+},
+{
+"nome": "Vibo Valentia",
+"provincia": "Vibo Valentia",
+"sigla": "VV",
+"regione": "Calabria",
+"popolazione": 33357
+},
+{
+"nome": "Brugherio",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 33170
+},
+{
+"nome": "Crema",
+"provincia": "Cremona",
+"sigla": "CR",
+"regione": "Lombardia",
+"popolazione": 33091
+},
+{
+"nome": "Favara",
+"provincia": "Agrigento",
+"sigla": "AG",
+"regione": "Sicilia",
+"popolazione": 32972
+},
+{
+"nome": "Castelfranco Veneto",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 32894
+},
+{
+"nome": "Termoli",
+"provincia": "Campobasso",
+"sigla": "CB",
+"regione": "Molise",
+"popolazione": 32793
+},
+{
+"nome": "Villafranca di Verona",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 32747
+},
+{
+"nome": "Angri",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 32576
+},
+{
+"nome": "Grottaglie",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 32503
+},
+{
+"nome": "Santa Maria Capua Vetere",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 32503
+},
+{
+"nome": "Gubbio",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 32432
+},
+{
+"nome": "Massafra",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 32381
+},
+{
+"nome": "Milazzo",
+"provincia": "Messina",
+"sigla": "ME",
+"regione": "Sicilia",
+"popolazione": 32146
+},
+{
+"nome": "Camaiore",
+"provincia": "Lucca",
+"sigla": "LU",
+"regione": "Toscana",
+"popolazione": 32083
+},
+{
+"nome": "Lugo",
+"provincia": "Ravenna",
+"sigla": "RA",
+"regione": "Emilia-Romagna",
+"popolazione": 32062
+},
+{
+"nome": "Ostuni",
+"provincia": "Brindisi",
+"sigla": "BR",
+"regione": "Puglia",
+"popolazione": 31860
+},
+{
+"nome": "Castelvetrano",
+"provincia": "Trapani",
+"sigla": "TP",
+"regione": "Sicilia",
+"popolazione": 31824
+},
+{
+"nome": "Rosignano Marittimo",
+"provincia": "Livorno",
+"sigla": "LI",
+"regione": "Toscana",
+"popolazione": 31752
+},
+{
+"nome": "Nardò",
+"provincia": "Lecce",
+"sigla": "LE",
+"regione": "Puglia",
+"popolazione": 31688
+},
+{
+"nome": "Castelfranco Emilia",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 31656
+},
+{
+"nome": "Partinico",
+"provincia": "Palermo",
+"sigla": "PA",
+"regione": "Sicilia",
+"popolazione": 31401
+},
+{
+"nome": "Avola",
+"provincia": "Siracusa",
+"sigla": "SR",
+"regione": "Sicilia",
+"popolazione": 31328
+},
+{
+"nome": "Oristano",
+"provincia": "Oristano",
+"sigla": "OR",
+"regione": "Sardegna",
+"popolazione": 31155
+},
+{
+"nome": "San Giuliano Terme",
+"provincia": "Pisa",
+"sigla": "PI",
+"regione": "Toscana",
+"popolazione": 31103
+},
+{
+"nome": "San Lazzaro di Savena",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 31091
+},
+{
+"nome": "Sarno",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 31030
+},
+{
+"nome": "Fabriano",
+"provincia": "Ancona",
+"sigla": "AN",
+"regione": "Marche",
+"popolazione": 31020
+},
+{
+"nome": "Abbiategrasso",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 30994
+},
+{
+"nome": "San Donato Milanese",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 30992
+},
+{
+"nome": "Manduria",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 30921
+},
+{
+"nome": "Alba",
+"provincia": "Cuneo",
+"sigla": "CN",
+"regione": "Piemonte",
+"popolazione": 30804
+},
+{
+"nome": "Montebelluna",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 30765
+},
+{
+"nome": "Cernusco sul Naviglio",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 30697
+},
+{
+"nome": "Fonte Nuova",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 30572
+},
+{
+"nome": "Canosa di Puglia",
+"provincia": "Barletta-Andria-Trani",
+"sigla": "BT",
+"regione": "Puglia",
+"popolazione": 30422
+},
+{
+"nome": "Verbania",
+"provincia": "Verbano-Cusio-Ossola",
+"sigla": "VB",
+"regione": "Piemonte",
+"popolazione": 30332
+},
+{
+"nome": "Marigliano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 30247
+},
+{
+"nome": "Frattamaggiore",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 30241
+},
+{
+"nome": "Villaricca",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 30052
+},
+{
+"nome": "Mascalucia",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 29984
+},
+{
+"nome": "Gragnano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 29509
+},
+{
+"nome": "Valsamoggia",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 29427
+},
+{
+"nome": "Rapallo",
+"provincia": "Genova",
+"sigla": "GE",
+"regione": "Liguria",
+"popolazione": 29226
+},
+{
+"nome": "Comiso",
+"provincia": "Ragusa",
+"sigla": "RG",
+"regione": "Sicilia",
+"popolazione": 29184
+},
+{
+"nome": "Poggibonsi",
+"provincia": "Siena",
+"sigla": "SI",
+"regione": "Toscana",
+"popolazione": 28952
+},
+{
+"nome": "Bra",
+"provincia": "Cuneo",
+"sigla": "CN",
+"regione": "Piemonte",
+"popolazione": 28935
+},
+{
+"nome": "Cervia",
+"provincia": "Ravenna",
+"sigla": "RA",
+"regione": "Emilia-Romagna",
+"popolazione": 28896
+},
+{
+"nome": "Carbonia",
+"provincia": "Sud Sardegna",
+"sigla": "SU",
+"regione": "Sardegna",
+"popolazione": 28882
+},
+{
+"nome": "Aci Catena",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 28749
+},
+{
+"nome": "Selargius",
+"provincia": "Cagliari",
+"sigla": "CA",
+"regione": "Sardegna",
+"popolazione": 28684
+},
+{
+"nome": "Vittorio Veneto",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 28656
+},
+{
+"nome": "Alatri",
+"provincia": "Frosinone",
+"sigla": "FR",
+"regione": "Lazio",
+"popolazione": 28609
+},
+{
+"nome": "Carmagnola",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 28563
+},
+{
+"nome": "Treviglio",
+"provincia": "Bergamo",
+"sigla": "BG",
+"regione": "Lombardia",
+"popolazione": 28410
+},
+{
+"nome": "Giarre",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 28114
+},
+{
+"nome": "Pontedera",
+"provincia": "Pisa",
+"sigla": "PI",
+"regione": "Toscana",
+"popolazione": 28061
+},
+{
+"nome": "Erice",
+"provincia": "Trapani",
+"sigla": "TP",
+"regione": "Sicilia",
+"popolazione": 28012
+},
+{
+"nome": "Cecina",
+"provincia": "Livorno",
+"sigla": "LI",
+"regione": "Toscana",
+"popolazione": 27992
+},
+{
+"nome": "Niscemi",
+"provincia": "Caltanissetta",
+"sigla": "CL",
+"regione": "Sicilia",
+"popolazione": 27975
+},
+{
+"nome": "Enna",
+"provincia": "Enna",
+"sigla": "EN",
+"regione": "Sicilia",
+"popolazione": 27894
+},
+{
+"nome": "Gioia del Colle",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 27889
+},
+{
+"nome": "Mesagne",
+"provincia": "Brindisi",
+"sigla": "BR",
+"regione": "Puglia",
+"popolazione": 27753
+},
+{
+"nome": "Novi Ligure",
+"provincia": "Alessandria",
+"sigla": "AL",
+"regione": "Piemonte",
+"popolazione": 27682
+},
+{
+"nome": "Iglesias",
+"provincia": "Sud Sardegna",
+"sigla": "SU",
+"regione": "Sardegna",
+"popolazione": 27674
+},
+{
+"nome": "Mogliano Veneto",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 27608
+},
+{
+"nome": "San Miniato",
+"provincia": "Pisa",
+"sigla": "PI",
+"regione": "Toscana",
+"popolazione": 27585
+},
+{
+"nome": "Misilmeri",
+"provincia": "Palermo",
+"sigla": "PA",
+"regione": "Sicilia",
+"popolazione": 27570
+},
+{
+"nome": "San Giuseppe Vesuviano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 27467
+},
+{
+"nome": "Boscoreale",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 27457
+},
+{
+"nome": "Assisi",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 27377
+},
+{
+"nome": "Chiavari",
+"provincia": "Genova",
+"sigla": "GE",
+"regione": "Liguria",
+"popolazione": 27338
+},
+{
+"nome": "San Giovanni Rotondo",
+"provincia": "Foggia",
+"sigla": "FG",
+"regione": "Puglia",
+"popolazione": 27329
+},
+{
+"nome": "Sant'Anastasia",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 27296
+},
+{
+"nome": "Galatina",
+"provincia": "Lecce",
+"sigla": "LE",
+"regione": "Puglia",
+"popolazione": 27214
+},
+{
+"nome": "Putignano",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 27083
+},
+{
+"nome": "Mondragone",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 27070
+},
+{
+"nome": "Monfalcone",
+"provincia": "Gorizia",
+"sigla": "GO",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 27041
+},
+{
+"nome": "Triggiano",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 27007
+},
+{
+"nome": "San Giovanni in Persiceto",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 26992
+},
+{
+"nome": "Terlizzi",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 26986
+},
+{
+"nome": "Spinea",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 26862
+},
+{
+"nome": "Desenzano del Garda",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 26793
+},
+{
+"nome": "Santeramo in Colle",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 26770
+},
+{
+"nome": "Falconara Marittima",
+"provincia": "Ancona",
+"sigla": "AN",
+"regione": "Marche",
+"popolazione": 26710
+},
+{
+"nome": "Bacoli",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 26648
+},
+{
+"nome": "Assemini",
+"provincia": "Cagliari",
+"sigla": "CA",
+"regione": "Sardegna",
+"popolazione": 26620
+},
+{
+"nome": "Parabiago",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 26617
+},
+{
+"nome": "Valdagno",
+"provincia": "Vicenza",
+"sigla": "VI",
+"regione": "Veneto",
+"popolazione": 26575
+},
+{
+"nome": "Gravina di Catania",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 26543
+},
+{
+"nome": "Buccinasco",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 26503
+},
+{
+"nome": "Mirano",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 26456
+},
+{
+"nome": "Belpasso",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 26378
+},
+{
+"nome": "Garbagnate Milanese",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 26262
+},
+{
+"nome": "Sora",
+"provincia": "Frosinone",
+"sigla": "FR",
+"regione": "Lazio",
+"popolazione": 26247
+},
+{
+"nome": "Termini Imerese",
+"provincia": "Palermo",
+"sigla": "PA",
+"regione": "Sicilia",
+"popolazione": 26201
+},
+{
+"nome": "Tortona",
+"provincia": "Alessandria",
+"sigla": "AL",
+"regione": "Piemonte",
+"popolazione": 25986
+},
+{
+"nome": "Scicli",
+"provincia": "Ragusa",
+"sigla": "RG",
+"regione": "Sicilia",
+"popolazione": 25922
+},
+{
+"nome": "Chivasso",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 25914
+},
+{
+"nome": "Bresso",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 25712
+},
+{
+"nome": "Noicattaro",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 25710
+},
+{
+"nome": "Conversano",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 25683
+},
+{
+"nome": "Ruvo di Puglia",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 25662
+},
+{
+"nome": "Arzignano",
+"provincia": "Vicenza",
+"sigla": "VI",
+"regione": "Veneto",
+"popolazione": 25589
+},
+{
+"nome": "Mola di Bari",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 25567
+},
+{
+"nome": "Fidenza",
+"provincia": "Parma",
+"sigla": "PR",
+"regione": "Emilia-Romagna",
+"popolazione": 25521
+},
+{
+"nome": "Pompei",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 25440
+},
+{
+"nome": "Cesenatico",
+"provincia": "Forlì-Cesena",
+"sigla": "FC",
+"regione": "Emilia-Romagna",
+"popolazione": 25412
+},
+{
+"nome": "Bagno a Ripoli",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 25403
+},
+{
+"nome": "Quarrata",
+"provincia": "Pistoia",
+"sigla": "PT",
+"regione": "Toscana",
+"popolazione": 25378
+},
+{
+"nome": "Porto Sant'Elpidio",
+"provincia": "Fermo",
+"sigla": "FM",
+"regione": "Marche",
+"popolazione": 25324
+},
+{
+"nome": "Vimercate",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 25309
+},
+{
+"nome": "Portogruaro",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 25140
+},
+{
+"nome": "Pontecagnano Faiano",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 25096
+},
+{
+"nome": "Lainate",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 25054
+},
+{
+"nome": "Legnago",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 24992
+},
+{
+"nome": "Roseto degli Abruzzi",
+"provincia": "Teramo",
+"sigla": "TE",
+"regione": "Abruzzo",
+"popolazione": 24940
+},
+{
+"nome": "Correggio",
+"provincia": "Reggio nell'Emilia",
+"sigla": "RE",
+"regione": "Emilia-Romagna",
+"popolazione": 24825
+},
+{
+"nome": "Orta di Atella",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 24796
+},
+{
+"nome": "Scandiano",
+"provincia": "Reggio nell'Emilia",
+"sigla": "RE",
+"regione": "Emilia-Romagna",
+"popolazione": 24792
+},
+{
+"nome": "Qualiano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 24744
+},
+{
+"nome": "Fossano",
+"provincia": "Cuneo",
+"sigla": "CN",
+"regione": "Piemonte",
+"popolazione": 24710
+},
+{
+"nome": "Giussano",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 24527
+},
+{
+"nome": "Lentini",
+"provincia": "Siracusa",
+"sigla": "SR",
+"regione": "Sicilia",
+"popolazione": 24484
+},
+{
+"nome": "Jesolo",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 24479
+},
+{
+"nome": "Vignola",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 24344
+},
+{
+"nome": "Seriate",
+"provincia": "Bergamo",
+"sigla": "BG",
+"regione": "Lombardia",
+"popolazione": 24336
+},
+{
+"nome": "Sulmona",
+"provincia": "L'Aquila",
+"sigla": "AQ",
+"regione": "Abruzzo",
+"popolazione": 24275
+},
+{
+"nome": "Pietrasanta",
+"provincia": "Lucca",
+"sigla": "LU",
+"regione": "Toscana",
+"popolazione": 24179
+},
+{
+"nome": "Nocera Superiore",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 24151
+},
+{
+"nome": "San Giovanni Lupatoto",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 24148
+},
+{
+"nome": "Sezze",
+"provincia": "Latina",
+"sigla": "LT",
+"regione": "Lazio",
+"popolazione": 24114
+},
+{
+"nome": "Montevarchi",
+"provincia": "Arezzo",
+"sigla": "AR",
+"regione": "Toscana",
+"popolazione": 23971
+},
+{
+"nome": "Mirandola",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 23960
+},
+{
+"nome": "Ventimiglia",
+"provincia": "Imperia",
+"sigla": "IM",
+"regione": "Liguria",
+"popolazione": 23926
+},
+{
+"nome": "Copertino",
+"provincia": "Lecce",
+"sigla": "LE",
+"regione": "Puglia",
+"popolazione": 23870
+},
+{
+"nome": "Francavilla al Mare",
+"provincia": "Chieti",
+"sigla": "CH",
+"regione": "Abruzzo",
+"popolazione": 23816
+},
+{
+"nome": "Genzano di Roma",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 23780
+},
+{
+"nome": "Montichiari",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 23734
+},
+{
+"nome": "Noto",
+"provincia": "Siracusa",
+"sigla": "SR",
+"regione": "Sicilia",
+"popolazione": 23704
+},
+{
+"nome": "Biancavilla",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 23703
+},
+{
+"nome": "Palma di Montechiaro",
+"provincia": "Agrigento",
+"sigla": "AG",
+"regione": "Sicilia",
+"popolazione": 23643
+},
+{
+"nome": "Ivrea",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 23592
+},
+{
+"nome": "Albenga",
+"provincia": "Savona",
+"sigla": "SV",
+"regione": "Liguria",
+"popolazione": 23576
+},
+{
+"nome": "Ottaviano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 23543
+},
+{
+"nome": "Mariano Comense",
+"provincia": "Como",
+"sigla": "CO",
+"regione": "Lombardia",
+"popolazione": 23500
+},
+{
+"nome": "Albignasego",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 23464
+},
+{
+"nome": "Ortona",
+"provincia": "Chieti",
+"sigla": "CH",
+"regione": "Abruzzo",
+"popolazione": 23425
+},
+{
+"nome": "San Cataldo",
+"provincia": "Caltanissetta",
+"sigla": "CL",
+"regione": "Sicilia",
+"popolazione": 23424
+},
+{
+"nome": "Cesano Boscone",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 23398
+},
+{
+"nome": "Lumezzane",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 23390
+},
+{
+"nome": "Montecchio Maggiore",
+"provincia": "Vicenza",
+"sigla": "VI",
+"regione": "Veneto",
+"popolazione": 23315
+},
+{
+"nome": "Capoterra",
+"provincia": "Cagliari",
+"sigla": "CA",
+"regione": "Sardegna",
+"popolazione": 23255
+},
+{
+"nome": "Thiene",
+"provincia": "Vicenza",
+"sigla": "VI",
+"regione": "Veneto",
+"popolazione": 23254
+},
+{
+"nome": "Muggiò",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 23208
+},
+{
+"nome": "Giulianova",
+"provincia": "Teramo",
+"sigla": "TE",
+"regione": "Abruzzo",
+"popolazione": 23199
+},
+{
+"nome": "Figline e Incisa Valdarno",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 23124
+},
+{
+"nome": "Ceccano",
+"provincia": "Frosinone",
+"sigla": "FR",
+"regione": "Lazio",
+"popolazione": 23098
+},
+{
+"nome": "Meda",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 23073
+},
+{
+"nome": "Volla",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 22989
+},
+{
+"nome": "Castel Volturno",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 22882
+},
+{
+"nome": "Dalmine",
+"provincia": "Bergamo",
+"sigla": "BG",
+"regione": "Lombardia",
+"popolazione": 22881
+},
+{
+"nome": "Magenta",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 22877
+},
+{
+"nome": "Fucecchio",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 22785
+},
+{
+"nome": "Seveso",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 22733
+},
+{
+"nome": "Floridia",
+"provincia": "Siracusa",
+"sigla": "SR",
+"regione": "Sicilia",
+"popolazione": 22685
+},
+{
+"nome": "Comacchio",
+"provincia": "Ferrara",
+"sigla": "FE",
+"regione": "Emilia-Romagna",
+"popolazione": 22648
+},
+{
+"nome": "Ginosa",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 22582
+},
+{
+"nome": "Orbassano",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 22537
+},
+{
+"nome": "Ariano Irpino",
+"provincia": "Avellino",
+"sigla": "AV",
+"regione": "Campania",
+"popolazione": 22517
+},
+{
+"nome": "Castrovillari",
+"provincia": "Cosenza",
+"sigla": "CS",
+"regione": "Calabria",
+"popolazione": 22515
+},
+{
+"nome": "Cortona",
+"provincia": "Arezzo",
+"sigla": "AR",
+"regione": "Toscana",
+"popolazione": 22495
+},
+{
+"nome": "Porto Torres",
+"provincia": "Sassari",
+"sigla": "SS",
+"regione": "Sardegna",
+"popolazione": 22391
+},
+{
+"nome": "Massarosa",
+"provincia": "Lucca",
+"sigla": "LU",
+"regione": "Toscana",
+"popolazione": 22330
+},
+{
+"nome": "Cardito",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 22322
+},
+{
+"nome": "Nova Milanese",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 22315
+},
+{
+"nome": "Peschiera Borromeo",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 22254
+},
+{
+"nome": "Mondovì",
+"provincia": "Cuneo",
+"sigla": "CN",
+"regione": "Piemonte",
+"popolazione": 22253
+},
+{
+"nome": "Sessa Aurunca",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 22216
+},
+{
+"nome": "Piazza Armerina",
+"provincia": "Enna",
+"sigla": "EN",
+"regione": "Sicilia",
+"popolazione": 22196
+},
+{
+"nome": "Selvazzano Dentro",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 22145
+},
+{
+"nome": "Argenta",
+"provincia": "Ferrara",
+"sigla": "FE",
+"regione": "Emilia-Romagna",
+"popolazione": 22133
+},
+{
+"nome": "Pachino",
+"provincia": "Siracusa",
+"sigla": "SR",
+"regione": "Sicilia",
+"popolazione": 22068
+},
+{
+"nome": "Castiglione delle Stiviere",
+"provincia": "Mantova",
+"sigla": "MN",
+"regione": "Lombardia",
+"popolazione": 22052
+},
+{
+"nome": "San Giovanni la Punta",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 22049
+},
+{
+"nome": "Mercato San Severino",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 22036
+},
+{
+"nome": "Isernia",
+"provincia": "Isernia",
+"sigla": "IS",
+"regione": "Molise",
+"popolazione": 22025
+},
+{
+"nome": "Capaccio Paestum",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 22016
+},
+{
+"nome": "Vigonza",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 21993
+},
+{
+"nome": "Sarzana",
+"provincia": "La Spezia",
+"sigla": "SP",
+"regione": "Liguria",
+"popolazione": 21829
+},
+{
+"nome": "Bastia Umbra",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 21653
+},
+{
+"nome": "Sondrio",
+"provincia": "Sondrio",
+"sigla": "SO",
+"regione": "Lombardia",
+"popolazione": 21642
+},
+{
+"nome": "Colleferro",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 21574
+},
+{
+"nome": "Palo del Colle",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 21555
+},
+{
+"nome": "Rosolini",
+"provincia": "Siracusa",
+"sigla": "SR",
+"regione": "Sicilia",
+"popolazione": 21526
+},
+{
+"nome": "Follonica",
+"provincia": "Grosseto",
+"sigla": "GR",
+"regione": "Toscana",
+"popolazione": 21479
+},
+{
+"nome": "Acri",
+"provincia": "Cosenza",
+"sigla": "CS",
+"regione": "Calabria",
+"popolazione": 21458
+},
+{
+"nome": "Anagni",
+"provincia": "Frosinone",
+"sigla": "FR",
+"regione": "Lazio",
+"popolazione": 21441
+},
+{
+"nome": "Paese",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 21432
+},
+{
+"nome": "Recanati",
+"provincia": "Macerata",
+"sigla": "MC",
+"regione": "Marche",
+"popolazione": 21416
+},
+{
+"nome": "Cassano Magnago",
+"provincia": "Varese",
+"sigla": "VA",
+"regione": "Lombardia",
+"popolazione": 21386
+},
+{
+"nome": "Colle di Val d'Elsa",
+"provincia": "Siena",
+"sigla": "SI",
+"regione": "Toscana",
+"popolazione": 21256
+},
+{
+"nome": "Poggiomarino",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 21206
+},
+{
+"nome": "Martellago",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 21171
+},
+{
+"nome": "Borgomanero",
+"provincia": "Novara",
+"sigla": "NO",
+"regione": "Piemonte",
+"popolazione": 21166
+},
+{
+"nome": "San Nicola la Strada",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 21157
+},
+{
+"nome": "Orvieto",
+"provincia": "Terni",
+"sigla": "TR",
+"regione": "Umbria",
+"popolazione": 21064
+},
+{
+"nome": "Acquaviva delle Fonti",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 21038
+},
+{
+"nome": "Tremestieri Etneo",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 21032
+},
+{
+"nome": "Ferentino",
+"provincia": "Frosinone",
+"sigla": "FR",
+"regione": "Lazio",
+"popolazione": 20966
+},
+{
+"nome": "Savigliano",
+"provincia": "Cuneo",
+"sigla": "CN",
+"regione": "Piemonte",
+"popolazione": 20935
+},
+{
+"nome": "Senago",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 20914
+},
+{
+"nome": "Santarcangelo di Romagna",
+"provincia": "Rimini",
+"sigla": "RN",
+"regione": "Emilia-Romagna",
+"popolazione": 20839
+},
+{
+"nome": "Vico Equense",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 20839
+},
+{
+"nome": "Casal di Principe",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 20828
+},
+{
+"nome": "Mentana",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 20772
+},
+{
+"nome": "Monsummano Terme",
+"provincia": "Pistoia",
+"sigla": "PT",
+"regione": "Toscana",
+"popolazione": 20767
+},
+{
+"nome": "Veroli",
+"provincia": "Frosinone",
+"sigla": "FR",
+"regione": "Lazio",
+"popolazione": 20763
+},
+{
+"nome": "Gaeta",
+"provincia": "Latina",
+"sigla": "LT",
+"regione": "Lazio",
+"popolazione": 20762
+},
+{
+"nome": "Frascati",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 20755
+},
+{
+"nome": "Bressanone",
+"provincia": "Bolzano/Bozen",
+"sigla": "BZ",
+"regione": "Trentino-Alto Adige/Südtirol",
+"popolazione": 20677
+},
+{
+"nome": "Agropoli",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 20610
+},
+{
+"nome": "Suzzara",
+"provincia": "Mantova",
+"sigla": "MN",
+"regione": "Lombardia",
+"popolazione": 20545
+},
+{
+"nome": "Pontassieve",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 20529
+},
+{
+"nome": "Feltre",
+"provincia": "Belluno",
+"sigla": "BL",
+"regione": "Veneto",
+"popolazione": 20525
+},
+{
+"nome": "Palestrina",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 20498
+},
+{
+"nome": "Casarano",
+"provincia": "Lecce",
+"sigla": "LE",
+"regione": "Puglia",
+"popolazione": 20489
+},
+{
+"nome": "Castel San Pietro Terme",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 20468
+},
+{
+"nome": "Monserrato",
+"provincia": "Cagliari",
+"sigla": "CA",
+"regione": "Sardegna",
+"popolazione": 20449
+},
+{
+"nome": "Pergine Valsugana",
+"provincia": "Trento",
+"sigla": "TN",
+"regione": "Trentino-Alto Adige/Südtirol",
+"popolazione": 20446
+},
+{
+"nome": "Giovinazzo",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 20433
+},
+{
+"nome": "Gallipoli",
+"provincia": "Lecce",
+"sigla": "LE",
+"regione": "Puglia",
+"popolazione": 20398
+},
+{
+"nome": "Tolentino",
+"provincia": "Macerata",
+"sigla": "MC",
+"regione": "Marche",
+"popolazione": 20336
+},
+{
+"nome": "San Bonifacio",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 20275
+},
+{
+"nome": "Corciano",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 20255
+},
+{
+"nome": "Adria",
+"provincia": "Rovigo",
+"sigla": "RO",
+"regione": "Veneto",
+"popolazione": 20233
+},
+{
+"nome": "Ceglie Messapica",
+"provincia": "Brindisi",
+"sigla": "BR",
+"regione": "Puglia",
+"popolazione": 20209
+},
+{
+"nome": "Cornaredo",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 20121
+},
+{
+"nome": "Oderzo",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 20068
+},
+{
+"nome": "Acqui Terme",
+"provincia": "Alessandria",
+"sigla": "AL",
+"regione": "Piemonte",
+"popolazione": 20054
+},
+{
+"nome": "Narni",
+"provincia": "Terni",
+"sigla": "TR",
+"regione": "Umbria",
+"popolazione": 20054
+},
+{
+"nome": "Trezzano sul Naviglio",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 20018
+},
+{
+"nome": "Cittadella",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 19956
+},
+{
+"nome": "Cormano",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 19944
+},
+{
+"nome": "Novate Milanese",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 19938
+},
+{
+"nome": "Sacile",
+"provincia": "Pordenone",
+"sigla": "PN",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 19897
+},
+{
+"nome": "Sestu",
+"provincia": "Cagliari",
+"sigla": "CA",
+"regione": "Sardegna",
+"popolazione": 19893
+},
+{
+"nome": "Trecate",
+"provincia": "Novara",
+"sigla": "NO",
+"regione": "Piemonte",
+"popolazione": 19856
+},
+{
+"nome": "Villabate",
+"provincia": "Palermo",
+"sigla": "PA",
+"regione": "Sicilia",
+"popolazione": 19819
+},
+{
+"nome": "Montecatini-Terme",
+"provincia": "Pistoia",
+"sigla": "PT",
+"regione": "Toscana",
+"popolazione": 19674
+},
+{
+"nome": "Valenza",
+"provincia": "Alessandria",
+"sigla": "AL",
+"regione": "Piemonte",
+"popolazione": 19671
+},
+{
+"nome": "San Vito dei Normanni",
+"provincia": "Brindisi",
+"sigla": "BR",
+"regione": "Puglia",
+"popolazione": 19620
+},
+{
+"nome": "Sant'Antonio Abate",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 19546
+},
+{
+"nome": "Salsomaggiore Terme",
+"provincia": "Parma",
+"sigla": "PR",
+"regione": "Emilia-Romagna",
+"popolazione": 19505
+},
+{
+"nome": "Bussolengo",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 19483
+},
+{
+"nome": "Minturno",
+"provincia": "Latina",
+"sigla": "LT",
+"regione": "Lazio",
+"popolazione": 19472
+},
+{
+"nome": "Palazzolo sull'Oglio",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 19472
+},
+{
+"nome": "Montoro",
+"provincia": "Avellino",
+"sigla": "AV",
+"regione": "Campania",
+"popolazione": 19456
+},
+{
+"nome": "Pescia",
+"provincia": "Pistoia",
+"sigla": "PT",
+"regione": "Toscana",
+"popolazione": 19435
+},
+{
+"nome": "Gorgonzola",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 19402
+},
+{
+"nome": "Abano Terme",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 19349
+},
+{
+"nome": "Castellana Grotte",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 19340
+},
+{
+"nome": "Ribera",
+"provincia": "Agrigento",
+"sigla": "AG",
+"regione": "Sicilia",
+"popolazione": 19302
+},
+{
+"nome": "Noci",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 19285
+},
+{
+"nome": "Casamassima",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 19246
+},
+{
+"nome": "Rivalta di Torino",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 19245
+},
+{
+"nome": "Bronte",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 19234
+},
+{
+"nome": "Viadana",
+"provincia": "Mantova",
+"sigla": "MN",
+"regione": "Lombardia",
+"popolazione": 19157
+},
+{
+"nome": "Grottaferrata",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 19156
+},
+{
+"nome": "Settimo Milanese",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 19148
+},
+{
+"nome": "Arese",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 19138
+},
+{
+"nome": "Piove di Sacco",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 19067
+},
+{
+"nome": "Gioia Tauro",
+"provincia": "Reggio Calabria",
+"sigla": "RC",
+"regione": "Calabria",
+"popolazione": 19063
+},
+{
+"nome": "Capua",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 19036
+},
+{
+"nome": "Lastra a Signa",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 18960
+},
+{
+"nome": "Pozzallo",
+"provincia": "Ragusa",
+"sigla": "RG",
+"regione": "Sicilia",
+"popolazione": 18929
+},
+{
+"nome": "San Mauro Torinese",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 18925
+},
+{
+"nome": "Cusano Milanino",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 18905
+},
+{
+"nome": "Scorzè",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 18904
+},
+{
+"nome": "San Salvo",
+"provincia": "Chieti",
+"sigla": "CH",
+"regione": "Abruzzo",
+"popolazione": 18848
+},
+{
+"nome": "Sabaudia",
+"provincia": "Latina",
+"sigla": "LT",
+"regione": "Lazio",
+"popolazione": 18812
+},
+{
+"nome": "Romano di Lombardia",
+"provincia": "Bergamo",
+"sigla": "BG",
+"regione": "Lombardia",
+"popolazione": 18784
+},
+{
+"nome": "Palmi",
+"provincia": "Reggio Calabria",
+"sigla": "RC",
+"regione": "Calabria",
+"popolazione": 18721
+},
+{
+"nome": "Marsciano",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 18701
+},
+{
+"nome": "Ischia",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 18688
+},
+{
+"nome": "Casavatore",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 18663
+},
+{
+"nome": "Castelfidardo",
+"provincia": "Ancona",
+"sigla": "AN",
+"regione": "Marche",
+"popolazione": 18645
+},
+{
+"nome": "Casalgrande",
+"provincia": "Reggio nell'Emilia",
+"sigla": "RE",
+"regione": "Emilia-Romagna",
+"popolazione": 18635
+},
+{
+"nome": "Bellaria-Igea Marina",
+"provincia": "Rimini",
+"sigla": "RN",
+"regione": "Emilia-Romagna",
+"popolazione": 18591
+},
+{
+"nome": "Anguillara Sabazia",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 18575
+},
+{
+"nome": "Spoltore",
+"provincia": "Pescara",
+"sigla": "PE",
+"regione": "Abruzzo",
+"popolazione": 18566
+},
+{
+"nome": "Cassano d'Adda",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 18552
+},
+{
+"nome": "Bracciano",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 18549
+},
+{
+"nome": "Rutigliano",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 18418
+},
+{
+"nome": "Ciriè",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 18415
+},
+{
+"nome": "Chiari",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 18391
+},
+{
+"nome": "Ghedi",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 18321
+},
+{
+"nome": "Ariccia",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 18311
+},
+{
+"nome": "Cordenons",
+"provincia": "Pordenone",
+"sigla": "PN",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 18203
+},
+{
+"nome": "Melzo",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 18203
+},
+{
+"nome": "Zola Predosa",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 18193
+},
+{
+"nome": "Piossasco",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 18186
+},
+{
+"nome": "Domodossola",
+"provincia": "Verbano-Cusio-Ossola",
+"sigla": "VB",
+"regione": "Piemonte",
+"popolazione": 18175
+},
+{
+"nome": "Sestri Levante",
+"provincia": "Genova",
+"sigla": "GE",
+"regione": "Liguria",
+"popolazione": 18172
+},
+{
+"nome": "Montalto Uffugo",
+"provincia": "Cosenza",
+"sigla": "CS",
+"regione": "Calabria",
+"popolazione": 18168
+},
+{
+"nome": "Cercola",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 18128
+},
+{
+"nome": "Aci Castello",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 18122
+},
+{
+"nome": "Beinasco",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 18104
+},
+{
+"nome": "Albino",
+"provincia": "Bergamo",
+"sigla": "BG",
+"regione": "Lombardia",
+"popolazione": 18087
+},
+{
+"nome": "Grumo Nevano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 18017
+},
+{
+"nome": "Budrio",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 18008
+},
+{
+"nome": "Carlentini",
+"provincia": "Siracusa",
+"sigla": "SR",
+"regione": "Sicilia",
+"popolazione": 17958
+},
+{
+"nome": "San Giovanni in Fiore",
+"provincia": "Cosenza",
+"sigla": "CS",
+"regione": "Calabria",
+"popolazione": 17912
+},
+{
+"nome": "Montemurlo",
+"provincia": "Prato",
+"sigla": "PO",
+"regione": "Toscana",
+"popolazione": 17908
+},
+{
+"nome": "Valenzano",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 17897
+},
+{
+"nome": "Villorba",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 17883
+},
+{
+"nome": "Borgo San Lorenzo",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 17854
+},
+{
+"nome": "Trentola Ducenta",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 17797
+},
+{
+"nome": "Tradate",
+"provincia": "Varese",
+"sigla": "VA",
+"regione": "Lombardia",
+"popolazione": 17729
+},
+{
+"nome": "Carate Brianza",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 17684
+},
+{
+"nome": "Tricase",
+"provincia": "Lecce",
+"sigla": "LE",
+"regione": "Puglia",
+"popolazione": 17665
+},
+{
+"nome": "Polignano a Mare",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 17567
+},
+{
+"nome": "Rovato",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 17562
+},
+{
+"nome": "Savignano sul Rubicone",
+"provincia": "Forlì-Cesena",
+"sigla": "FC",
+"regione": "Emilia-Romagna",
+"popolazione": 17521
+},
+{
+"nome": "Castel Maggiore",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 17507
+},
+{
+"nome": "Castelfiorentino",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 17489
+},
+{
+"nome": "Corbetta",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 17460
+},
+{
+"nome": "Monselice",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 17451
+},
+{
+"nome": "Signa",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 17451
+},
+{
+"nome": "Melfi",
+"provincia": "Potenza",
+"sigla": "PZ",
+"regione": "Basilicata",
+"popolazione": 17425
+},
+{
+"nome": "Santa Marinella",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 17403
+},
+{
+"nome": "Terzigno",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 17367
+},
+{
+"nome": "Torremaggiore",
+"provincia": "Foggia",
+"sigla": "FG",
+"regione": "Puglia",
+"popolazione": 17365
+},
+{
+"nome": "Pisticci",
+"provincia": "Matera",
+"sigla": "MT",
+"regione": "Basilicata",
+"popolazione": 17361
+},
+{
+"nome": "Santa Maria di Sala",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 17295
+},
+{
+"nome": "Arcore",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 17285
+},
+{
+"nome": "Cassano all'Ionio",
+"provincia": "Cosenza",
+"sigla": "CS",
+"regione": "Calabria",
+"popolazione": 17281
+},
+{
+"nome": "Aci Sant'Antonio",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 17270
+},
+{
+"nome": "Saluzzo",
+"provincia": "Cuneo",
+"sigla": "CN",
+"regione": "Piemonte",
+"popolazione": 17224
+},
+{
+"nome": "Pavullo nel Frignano",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 17198
+},
+{
+"nome": "Scordia",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 17185
+},
+{
+"nome": "Castellaneta",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 17125
+},
+{
+"nome": "San Felice a Cancello",
+"provincia": "Caserta",
+"sigla": "CE",
+"regione": "Campania",
+"popolazione": 17110
+},
+{
+"nome": "Adelfia",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 17101
+},
+{
+"nome": "Nerviano",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 17089
+},
+{
+"nome": "Bareggio",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 17035
+},
+{
+"nome": "Sona",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 17030
+},
+{
+"nome": "Copparo",
+"provincia": "Ferrara",
+"sigla": "FE",
+"regione": "Emilia-Romagna",
+"popolazione": 17017
+},
+{
+"nome": "Orta Nova",
+"provincia": "Foggia",
+"sigla": "FG",
+"regione": "Puglia",
+"popolazione": 16999
+},
+{
+"nome": "Sant'Elpidio a Mare",
+"provincia": "Fermo",
+"sigla": "FM",
+"regione": "Marche",
+"popolazione": 16968
+},
+{
+"nome": "Fiorano Modenese",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 16945
+},
+{
+"nome": "Negrar di Valpolicella",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 16935
+},
+{
+"nome": "Zagarolo",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 16922
+},
+{
+"nome": "Laives",
+"provincia": "Bolzano/Bozen",
+"sigla": "BZ",
+"regione": "Trentino-Alto Adige/Südtirol",
+"popolazione": 16909
+},
+{
+"nome": "Somma Lombardo",
+"provincia": "Varese",
+"sigla": "VA",
+"regione": "Lombardia",
+"popolazione": 16905
+},
+{
+"nome": "Todi",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 16900
+},
+{
+"nome": "Alpignano",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 16893
+},
+{
+"nome": "Pianoro",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 16890
+},
+{
+"nome": "San Giovanni Valdarno",
+"provincia": "Arezzo",
+"sigla": "AR",
+"regione": "Toscana",
+"popolazione": 16890
+},
+{
+"nome": "San Casciano in Val di Pesa",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 16883
+},
+{
+"nome": "Siderno",
+"provincia": "Reggio Calabria",
+"sigla": "RC",
+"regione": "Calabria",
+"popolazione": 16879
+},
+{
+"nome": "Arco",
+"provincia": "Trento",
+"sigla": "TN",
+"regione": "Trentino-Alto Adige/Südtirol",
+"popolazione": 16871
+},
+{
+"nome": "Porto Empedocle",
+"provincia": "Agrigento",
+"sigla": "AG",
+"regione": "Sicilia",
+"popolazione": 16841
+},
+{
+"nome": "Agliana",
+"provincia": "Pistoia",
+"sigla": "PT",
+"regione": "Toscana",
+"popolazione": 16792
+},
+{
+"nome": "Baronissi",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 16790
+},
+{
+"nome": "Melegnano",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 16774
+},
+{
+"nome": "Preganziol",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 16772
+},
+{
+"nome": "Sinnai",
+"provincia": "Cagliari",
+"sigla": "CA",
+"regione": "Sardegna",
+"popolazione": 16730
+},
+{
+"nome": "Bagnacavallo",
+"provincia": "Ravenna",
+"sigla": "RA",
+"regione": "Emilia-Romagna",
+"popolazione": 16715
+},
+{
+"nome": "Collesalvetti",
+"provincia": "Livorno",
+"sigla": "LI",
+"regione": "Toscana",
+"popolazione": 16707
+},
+{
+"nome": "Calenzano",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 16637
+},
+{
+"nome": "Maranello",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 16622
+},
+{
+"nome": "Malnate",
+"provincia": "Varese",
+"sigla": "VA",
+"regione": "Lombardia",
+"popolazione": 16604
+},
+{
+"nome": "Forio",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 16597
+},
+{
+"nome": "Bovisio-Masciago",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 16596
+},
+{
+"nome": "Este",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 16576
+},
+{
+"nome": "Sorrento",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 16563
+},
+{
+"nome": "Cattolica",
+"provincia": "Rimini",
+"sigla": "RN",
+"regione": "Emilia-Romagna",
+"popolazione": 16550
+},
+{
+"nome": "Palagonia",
+"provincia": "Catania",
+"sigla": "CT",
+"regione": "Sicilia",
+"popolazione": 16540
+},
+{
+"nome": "Medicina",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 16526
+},
+{
+"nome": "Erba",
+"provincia": "Como",
+"sigla": "CO",
+"regione": "Lombardia",
+"popolazione": 16503
+},
+{
+"nome": "Sava",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 16501
+},
+{
+"nome": "Umbertide",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 16481
+},
+{
+"nome": "Vedelago",
+"provincia": "Treviso",
+"sigla": "TV",
+"regione": "Veneto",
+"popolazione": 16434
+},
+{
+"nome": "Vimodrone",
+"provincia": "Milano",
+"sigla": "MI",
+"regione": "Lombardia",
+"popolazione": 16426
+},
+{
+"nome": "Paola",
+"provincia": "Cosenza",
+"sigla": "CS",
+"regione": "Calabria",
+"popolazione": 16416
+},
+{
+"nome": "Gussago",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 16403
+},
+{
+"nome": "Caronno Pertusella",
+"provincia": "Varese",
+"sigla": "VA",
+"regione": "Lombardia",
+"popolazione": 16397
+},
+{
+"nome": "Pescantina",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 16326
+},
+{
+"nome": "Giaveno",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 16281
+},
+{
+"nome": "Cerea",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 16251
+},
+{
+"nome": "Mottola",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 16241
+},
+{
+"nome": "Marcon",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 16215
+},
+{
+"nome": "Samarate",
+"provincia": "Varese",
+"sigla": "VA",
+"regione": "Lombardia",
+"popolazione": 16168
+},
+{
+"nome": "Sansepolcro",
+"provincia": "Arezzo",
+"sigla": "AR",
+"regione": "Toscana",
+"popolazione": 16108
+},
+{
+"nome": "Reggello",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 16076
+},
+{
+"nome": "Palagiano",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 16052
+},
+{
+"nome": "Tarquinia",
+"provincia": "Viterbo",
+"sigla": "VT",
+"regione": "Lazio",
+"popolazione": 16016
+},
+{
+"nome": "Brusciano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 16010
+},
+{
+"nome": "Policoro",
+"provincia": "Matera",
+"sigla": "MT",
+"regione": "Basilicata",
+"popolazione": 15976
+},
+{
+"nome": "Cadoneghe",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 15964
+},
+{
+"nome": "Porto San Giorgio",
+"provincia": "Fermo",
+"sigla": "FM",
+"regione": "Marche",
+"popolazione": 15957
+},
+{
+"nome": "Campagna",
+"provincia": "Salerno",
+"sigla": "SA",
+"regione": "Campania",
+"popolazione": 15953
+},
+{
+"nome": "Certaldo",
+"provincia": "Firenze",
+"sigla": "FI",
+"regione": "Toscana",
+"popolazione": 15935
+},
+{
+"nome": "San Nicandro Garganico",
+"provincia": "Foggia",
+"sigla": "FG",
+"regione": "Puglia",
+"popolazione": 15927
+},
+{
+"nome": "Porto Mantovano",
+"provincia": "Mantova",
+"sigla": "MN",
+"regione": "Lombardia",
+"popolazione": 15918
+},
+{
+"nome": "Carovigno",
+"provincia": "Brindisi",
+"sigla": "BR",
+"regione": "Puglia",
+"popolazione": 15896
+},
+{
+"nome": "Caravaggio",
+"provincia": "Bergamo",
+"sigla": "BG",
+"regione": "Lombardia",
+"popolazione": 15882
+},
+{
+"nome": "Bovolone",
+"provincia": "Verona",
+"sigla": "VR",
+"regione": "Veneto",
+"popolazione": 15846
+},
+{
+"nome": "Potenza Picena",
+"provincia": "Macerata",
+"sigla": "MC",
+"regione": "Marche",
+"popolazione": 15843
+},
+{
+"nome": "Riva del Garda",
+"provincia": "Trento",
+"sigla": "TN",
+"regione": "Trentino-Alto Adige/Südtirol",
+"popolazione": 15838
+},
+{
+"nome": "Isola di Capo Rizzuto",
+"provincia": "Crotone",
+"sigla": "KR",
+"regione": "Calabria",
+"popolazione": 15827
+},
+{
+"nome": "Codroipo",
+"provincia": "Udine",
+"sigla": "UD",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 15806
+},
+{
+"nome": "Galatone",
+"provincia": "Lecce",
+"sigla": "LE",
+"regione": "Puglia",
+"popolazione": 15754
+},
+{
+"nome": "Omegna",
+"provincia": "Verbano-Cusio-Ossola",
+"sigla": "VB",
+"regione": "Piemonte",
+"popolazione": 15744
+},
+{
+"nome": "Finale Emilia",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 15713
+},
+{
+"nome": "Frattaminore",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 15708
+},
+{
+"nome": "Noale",
+"provincia": "Venezia",
+"sigla": "VE",
+"regione": "Veneto",
+"popolazione": 15708
+},
+{
+"nome": "San Giorgio Ionico",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 15676
+},
+{
+"nome": "Rubano",
+"provincia": "Padova",
+"sigla": "PD",
+"regione": "Veneto",
+"popolazione": 15669
+},
+{
+"nome": "Molinella",
+"provincia": "Bologna",
+"sigla": "BO",
+"regione": "Emilia-Romagna",
+"popolazione": 15651
+},
+{
+"nome": "Grottammare",
+"provincia": "Ascoli Piceno",
+"sigla": "AP",
+"regione": "Marche",
+"popolazione": 15615
+},
+{
+"nome": "Civita Castellana",
+"provincia": "Viterbo",
+"sigla": "VT",
+"regione": "Lazio",
+"popolazione": 15596
+},
+{
+"nome": "Lonigo",
+"provincia": "Vicenza",
+"sigla": "VI",
+"regione": "Veneto",
+"popolazione": 15581
+},
+{
+"nome": "Rocca di Papa",
+"provincia": "Roma",
+"sigla": "RM",
+"regione": "Lazio",
+"popolazione": 15576
+},
+{
+"nome": "Lonato del Garda",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 15559
+},
+{
+"nome": "Azzano Decimo",
+"provincia": "Pordenone",
+"sigla": "PN",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 15554
+},
+{
+"nome": "Darfo Boario Terme",
+"provincia": "Brescia",
+"sigla": "BS",
+"regione": "Lombardia",
+"popolazione": 15524
+},
+{
+"nome": "Besana in Brianza",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 15510
+},
+{
+"nome": "Urbino",
+"provincia": "Pesaro e Urbino",
+"sigla": "PU",
+"regione": "Marche",
+"popolazione": 15501
+},
+{
+"nome": "Saviano",
+"provincia": "Napoli",
+"sigla": "NA",
+"regione": "Campania",
+"popolazione": 15488
+},
+{
+"nome": "Lentate sul Seveso",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 15486
+},
+{
+"nome": "Martinsicuro",
+"provincia": "Teramo",
+"sigla": "TE",
+"regione": "Abruzzo",
+"popolazione": 15484
+},
+{
+"nome": "Gualdo Tadino",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 15453
+},
+{
+"nome": "Castiglione del Lago",
+"provincia": "Perugia",
+"sigla": "PG",
+"regione": "Umbria",
+"popolazione": 15422
+},
+{
+"nome": "Silvi",
+"provincia": "Teramo",
+"sigla": "TE",
+"regione": "Abruzzo",
+"popolazione": 15401
+},
+{
+"nome": "Brunico",
+"provincia": "Bolzano/Bozen",
+"sigla": "BZ",
+"regione": "Trentino-Alto Adige/Südtirol",
+"popolazione": 15397
+},
+{
+"nome": "Capurso",
+"provincia": "Bari",
+"sigla": "BA",
+"regione": "Puglia",
+"popolazione": 15396
+},
+{
+"nome": "Codogno",
+"provincia": "Lodi",
+"sigla": "LO",
+"regione": "Lombardia",
+"popolazione": 15371
+},
+{
+"nome": "Corridonia",
+"provincia": "Macerata",
+"sigla": "MC",
+"regione": "Marche",
+"popolazione": 15322
+},
+{
+"nome": "Leini",
+"provincia": "Torino",
+"sigla": "TO",
+"regione": "Piemonte",
+"popolazione": 15320
+},
+{
+"nome": "Taurianova",
+"provincia": "Reggio Calabria",
+"sigla": "RC",
+"regione": "Calabria",
+"popolazione": 15310
+},
+{
+"nome": "Laterza",
+"provincia": "Taranto",
+"sigla": "TA",
+"regione": "Puglia",
+"popolazione": 15296
+},
+{
+"nome": "Porcia",
+"provincia": "Pordenone",
+"sigla": "PN",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 15251
+},
+{
+"nome": "Ponsacco",
+"provincia": "Pisa",
+"sigla": "PI",
+"regione": "Toscana",
+"popolazione": 15237
+},
+{
+"nome": "Oria",
+"provincia": "Brindisi",
+"sigla": "BR",
+"regione": "Puglia",
+"popolazione": 15228
+},
+{
+"nome": "Concorezzo",
+"provincia": "Monza e della Brianza",
+"sigla": "MB",
+"regione": "Lombardia",
+"popolazione": 15193
+},
+{
+"nome": "Nonantola",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 15179
+},
+{
+"nome": "Mortara",
+"provincia": "Pavia",
+"sigla": "PV",
+"regione": "Lombardia",
+"popolazione": 15156
+},
+{
+"nome": "Ispica",
+"provincia": "Ragusa",
+"sigla": "RG",
+"regione": "Sicilia",
+"popolazione": 15122
+},
+{
+"nome": "Bondeno",
+"provincia": "Ferrara",
+"sigla": "FE",
+"regione": "Emilia-Romagna",
+"popolazione": 15116
+},
+{
+"nome": "Casalmaggiore",
+"provincia": "Cremona",
+"sigla": "CR",
+"regione": "Lombardia",
+"popolazione": 15111
+},
+{
+"nome": "Altopascio",
+"provincia": "Lucca",
+"sigla": "LU",
+"regione": "Toscana",
+"popolazione": 15072
+},
+{
+"nome": "Soliera",
+"provincia": "Modena",
+"sigla": "MO",
+"regione": "Emilia-Romagna",
+"popolazione": 15061
+},
+{
+"nome": "Cirò Marina",
+"provincia": "Crotone",
+"sigla": "KR",
+"regione": "Calabria",
+"popolazione": 15051
+},
+{
+"nome": "Latiano",
+"provincia": "Brindisi",
+"sigla": "BR",
+"regione": "Puglia",
+"popolazione": 15045
+},
+{
+"nome": "San Vito al Tagliamento",
+"provincia": "Pordenone",
+"sigla": "PN",
+"regione": "Friuli-Venezia Giulia",
+"popolazione": 15011
+},
+{
+"nome": "Galliate",
+"provincia": "Novara",
+"sigla": "NO",
+"regione": "Piemonte",
+"popolazione": 15008
+}
+]
+}

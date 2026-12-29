@@ -1,0 +1,29 @@
+name: Costruisci app Mac
+
+# Compila l'app Mac (Tattoo Finder.app + .dmg) su un Mac in cloud di GitHub.
+# Si avvia a ogni push, oppure a mano da GitHub: scheda "Actions" > "Costruisci app Mac" > "Run workflow".
+# Alla fine, in fondo alla pagina del run, c'è "Artifacts": scarica "Tattoo-Finder-Mac" (contiene il .dmg).
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  mac:
+    runs-on: macos-latest        # Mac Apple Silicon (arm64)
+    steps:
+      - name: Scarica il codice
+        uses: actions/checkout@v4
+
+      - name: Costruisci .app e .dmg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # alza il limite di richieste per scaricare Python
+        run: python3 strumenti/costruisci_app.py
+
+      - name: Carica il risultato
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tattoo-Finder-Mac
+          path: pubblicazione/Installa-Tattoo-Finder-Mac.dmg
+          if-no-files-found: error
