@@ -16,7 +16,7 @@ conferma (Impostazioni di Sistema > Privacy e sicurezza > Apri comunque). Gli ag
 """
 from __future__ import annotations
 
-import json
+import hashlib
 import os
 import re
 import shutil
@@ -24,6 +24,7 @@ import subprocess
 import sys
 import tarfile
 import tempfile
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -49,22 +50,23 @@ def esegui(*cmd: str) -> None:
 
 def scarica_python(dest: Path) -> None:
     """Scarica l'ultimo Python «standalone» per Mac e lo mette in dest/ (dest/bin/python3)."""
-    api = "https://api.github.com/repos/astral-sh/python-build-standalone/releases/latest"
-    req = urllib.request.Request(api, headers={"User-Agent": "TattooFinder"})
-    token = os.environ.get("GITHUB_TOKEN")
-    if token:
-        req.add_header("Authorization", f"Bearer {token}")
+    # Niente API di GitHub: sui Mac in cloud l'indirizzo e' condiviso e risponde spesso "rate limit exceeded".
+    base = "https://github.com/astral-sh/python-build-standalone/releases"
+    req = urllib.request.Request(f"{base}/latest/download/SHA256SUMS", headers={"User-Agent": "TattooFinder"})
     with urllib.request.urlopen(req, timeout=60) as r:
-        rel = json.load(r)
-    schema = re.compile(rf"cpython-{re.escape(PY_SERIE)}\.\d+\+\d+-{ARCH}-apple-darwin-install_only\.tar\.gz$")
-    url = next((a["browser_download_url"] for a in rel["assets"] if schema.search(a["name"])), None)
-    if not url:
+        somme = r.read().decode("utf-8")
+    m = re.search(rf"(?m)^([0-9a-f]{{64}})\s+\*?(cpython-{re.escape(PY_SERIE)}\.\d+\+(\d+)-{ARCH}-apple-darwin-install_only\.tar\.gz)$", somme)
+    if not m:
         sys.exit(f"Non trovo un Python {PY_SERIE} per {ARCH} nell'ultima release di python-build-standalone.")
-    print(f"Scarico Python: {url.rsplit('/', 1)[1]}")
+    sha, nome, data = m.groups()
+    url = f"{base}/download/{data}/{urllib.parse.quote(nome)}"
+    print(f"Scarico Python: {nome}")
     with tempfile.TemporaryDirectory() as tmp:
         tgz = Path(tmp) / "python.tar.gz"
         with urllib.request.urlopen(url, timeout=300) as r, open(tgz, "wb") as f:
             shutil.copyfileobj(r, f)
+        if hashlib.sha256(tgz.read_bytes()).hexdigest() != sha:
+            sys.exit("Il Python scaricato non corrisponde a quello pubblicato: riprova.")
         with tarfile.open(tgz) as t:
             t.extractall(tmp)   # crea una cartella "python/"
         shutil.move(str(Path(tmp) / "python"), str(dest))
