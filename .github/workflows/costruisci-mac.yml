@@ -5,8 +5,6 @@ name: Costruisci app Mac
 # Alla fine, in fondo alla pagina del run, c'è "Artifacts": scarica "Tattoo-Finder-Mac" (contiene il .dmg).
 
 on:
-  push:
-    branches: [ main, master ]
   workflow_dispatch:
 
 jobs:

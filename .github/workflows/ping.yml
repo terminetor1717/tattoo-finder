@@ -1,0 +1,13 @@
+name: Ping (test Actions)
+
+# Prova veloce su Ubuntu per confermare che GitHub Actions funziona su questo account/repo.
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Actions funziona su Ubuntu."
