@@ -1,0 +1,17 @@
+# Build dell'app Mac su Codemagic (macchina macOS in cloud, piano gratuito).
+# Dopo aver collegato la repo su Codemagic: scheda del progetto > "Start new build" > workflow "mac".
+# A fine build, in "Artifacts", scarica Installa-Tattoo-Finder-Mac.dmg.
+workflows:
+  mac:
+    name: Costruisci app Mac
+    instance_type: mac_mini_m2        # Mac Apple Silicon (arm64)
+    max_build_duration: 60
+    environment:
+      xcode: latest
+    scripts:
+      - name: Costruisci .app e .dmg
+        script: |
+          python3 --version
+          python3 strumenti/costruisci_app.py
+    artifacts:
+      - pubblicazione/*.dmg
