@@ -21,10 +21,12 @@ Mac in cloud, gratis.
 1. Doppio clic su `Installa-Tattoo-Finder-Mac.dmg`.
 2. Trascina **Axas Tattoo Finder** nella cartella **Applicazioni**.
 3. Primo avvio: siccome l'app non è firmata con un account sviluppatore Apple, macOS mostra un avviso.
-   **Tasto destro (o Ctrl+clic) sull'app → Apri → Apri.** Da lì in poi parte con un doppio clic normale.
+   Chiudilo, poi **Impostazioni di Sistema → Privacy e sicurezza → Apri comunque**. Da lì in poi parte con
+   un doppio clic normale.
 4. Compare l'icona **AX** nella barra dei menu in alto e si apre il browser sull'app.
 
-> Alternativa all'avviso di macOS: `xattr -dr com.apple.quarantine "/Applications/Axas Tattoo Finder.app"`
+> Se macOS dice che l'app è **danneggiata**, oppure in alternativa all'avviso, apri il Terminale ed esegui:
+> `xattr -dr com.apple.quarantine "/Applications/Axas Tattoo Finder.app"`
 
 ## Aggiornamenti: **uguali a Windows**
 

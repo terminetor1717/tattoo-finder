@@ -11,8 +11,8 @@ Produce in pubblicazione/:
   Axas Tattoo Finder.app          il programma con l'icona nella barra dei menu e Python incluso
   Installa-Tattoo-Finder-Mac.dmg  il file da scaricare: si apre e si trascina l'app in Applicazioni
 
-L'app non è firmata con un account sviluppatore Apple: al primo avvio macOS chiede conferma (tasto
-destro sull'app, poi Apri). Gli aggiornamenti dell'app arrivano comunque da soli come su Windows.
+L'app ha solo una firma locale, non quella di un account sviluppatore Apple: al primo avvio macOS chiede
+conferma (Impostazioni di Sistema > Privacy e sicurezza > Apri comunque). Gli aggiornamenti dell'app arrivano comunque da soli come su Windows.
 """
 from __future__ import annotations
 
@@ -95,7 +95,7 @@ def costruisci_icone(risorse: Path, contents_lib: Path) -> None:
 def main() -> None:
     if sys.platform != "darwin":
         sys.exit("Questo script costruisce l'app Mac e va eseguito su macOS (lo fa GitHub Actions in cloud).")
-    for strumento in ("swiftc", "swift", "iconutil", "hdiutil"):
+    for strumento in ("swiftc", "swift", "iconutil", "hdiutil", "codesign"):
         if not shutil.which(strumento):
             sys.exit(f"Manca «{strumento}». Installa gli Xcode Command Line Tools: xcode-select --install")
 
@@ -130,7 +130,13 @@ def main() -> None:
     print("Includo Python...")
     scarica_python(risorse / "payload/runtime")
 
-    # 5) .dmg da scaricare (trascina in Applicazioni)
+    # 5) firma locale ("ad hoc"), per ultima: senza, macOS dice che l'app scaricata è danneggiata.
+    #    Non sostituisce la firma Apple: al primo avvio serve comunque la conferma.
+    print("Firmo l'app...")
+    esegui("codesign", "--force", "--deep", "--sign", "-", app)
+    esegui("codesign", "--verify", "--deep", "--strict", app)
+
+    # 6) .dmg da scaricare (trascina in Applicazioni)
     print("Creo il .dmg...")
     dmg = USCITA / "Installa-Tattoo-Finder-Mac.dmg"
     dmg.unlink(missing_ok=True)
